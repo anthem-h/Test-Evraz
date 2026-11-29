@@ -1,4 +1,4 @@
-# Primo RPA (REFramework + Excel) — Тестовое задание для компании «Евраз»
+# Тестовое задание для компании «Евраз»
 
 ## 🗺 Схема процесса (State Machine: Dispatcher — Performer)
 ![Схема State Machine](scheme.png)
