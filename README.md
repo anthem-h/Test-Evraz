@@ -7,7 +7,7 @@
 ---
 
 ## 🗺 Схема процесса (State Machine)
-![Схема State Machine](scheme.png)
+![Схема State Machine]()
 
 ## 1. Архитектура решения
 
