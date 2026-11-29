@@ -270,15 +270,6 @@
                         <Properties>
                             <SerializationItem>
                                 <IsListValue>false</IsListValue>
-                                <Name>ComponentName</Name>
-                                <Value xsi:type="xsd:string">Try Catch Получить транзакцию</Value>
-                            </SerializationItem>
-                            <SerializationItem>
-                                <IsListValue>false</IsListValue>
-                                <Name>Annotation</Name>
-                            </SerializationItem>
-                            <SerializationItem>
-                                <IsListValue>false</IsListValue>
                                 <Name>Exc</Name>
                                 <Value xsi:type="xsd:string">exception</Value>
                             </SerializationItem>
@@ -308,11 +299,20 @@
                             </SerializationItem>
                             <SerializationItem>
                                 <IsListValue>false</IsListValue>
+                                <Name>ComponentName</Name>
+                                <Value xsi:type="xsd:string">Try Catch Получить транзакцию</Value>
+                            </SerializationItem>
+                            <SerializationItem>
+                                <IsListValue>false</IsListValue>
                                 <Name>WaitBefore</Name>
                             </SerializationItem>
                             <SerializationItem>
                                 <IsListValue>false</IsListValue>
                                 <Name>WaitAfter</Name>
+                            </SerializationItem>
+                            <SerializationItem>
+                                <IsListValue>false</IsListValue>
+                                <Name>Annotation</Name>
                             </SerializationItem>
                             <SerializationItem>
                                 <IsListValue>false</IsListValue>
@@ -808,7 +808,7 @@ io_dTable_Summary.Columns.Add("Вес", typeof(double));</Value>
                                             <SerializationItem>
                                                 <IsListValue>false</IsListValue>
                                                 <Name>Equation</Name>
-                                                <Value xsi:type="xsd:string">io_dt_TransactionData?.Count == null</Value>
+                                                <Value xsi:type="xsd:string">io_dt_TransactionData?.Count == 0</Value>
                                             </SerializationItem>
                                             <SerializationItem>
                                                 <IsListValue>true</IsListValue>
@@ -993,6 +993,15 @@ io_dTable_Summary.Columns.Add("Вес", typeof(double));</Value>
                                 <AssemblyName>LTools.Workflow, Version=1.0.6.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
                                 <Properties>
                                     <SerializationItem>
+                                        <IsListValue>false</IsListValue>
+                                        <Name>ComponentName</Name>
+                                        <Value xsi:type="xsd:string">Множественное присвоение</Value>
+                                    </SerializationItem>
+                                    <SerializationItem>
+                                        <IsListValue>false</IsListValue>
+                                        <Name>Annotation</Name>
+                                    </SerializationItem>
+                                    <SerializationItem>
                                         <IsListValue>true</IsListValue>
                                         <Name>Items</Name>
                                         <ListValue>
@@ -1015,20 +1024,11 @@ io_dTable_Summary.Columns.Add("Вес", typeof(double));</Value>
                                     </SerializationItem>
                                     <SerializationItem>
                                         <IsListValue>false</IsListValue>
-                                        <Name>ComponentName</Name>
-                                        <Value xsi:type="xsd:string">Множественное присвоение</Value>
-                                    </SerializationItem>
-                                    <SerializationItem>
-                                        <IsListValue>false</IsListValue>
                                         <Name>WaitBefore</Name>
                                     </SerializationItem>
                                     <SerializationItem>
                                         <IsListValue>false</IsListValue>
                                         <Name>WaitAfter</Name>
-                                    </SerializationItem>
-                                    <SerializationItem>
-                                        <IsListValue>false</IsListValue>
-                                        <Name>Annotation</Name>
                                     </SerializationItem>
                                     <SerializationItem>
                                         <IsListValue>false</IsListValue>
@@ -1410,6 +1410,7 @@ io_dTable_Summary.Columns.Add("Вес", typeof(double));</Value>
         <ScriptVariable>
             <Name>io_dTable_Summary</Name>
             <Group />
+            <Comment>Результирующая таблица</Comment>
             <DataTypeString>System.Data.DataTable</DataTypeString>
             <Direction>IN_OUT</Direction>
         </ScriptVariable>
