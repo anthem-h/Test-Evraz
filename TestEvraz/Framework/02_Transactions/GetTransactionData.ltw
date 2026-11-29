@@ -178,7 +178,7 @@
                     <SerializationItem>
                         <IsListValue>false</IsListValue>
                         <Name>Equation</Name>
-                        <Value xsi:type="xsd:string">Equals(out_TransactionItem, default)</Value>
+                        <Value xsi:type="xsd:string">!Equals(out_TransactionItem, default)</Value>
                     </SerializationItem>
                     <SerializationItem>
                         <IsListValue>true</IsListValue>
