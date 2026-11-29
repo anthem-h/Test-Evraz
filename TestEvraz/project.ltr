@@ -7,5 +7,9 @@
     <Git />
     <LastOpenedItems>
         <string>C:\Users\user\Desktop\PetProjects\Test-Evraz\TestEvraz\Main.ltw</string>
+        <string>C:\Users\user\Desktop\PetProjects\Test-Evraz\TestEvraz\Framework\01_Init\InitApplications.ltw</string>
+        <string>C:\Users\user\Desktop\PetProjects\Test-Evraz\TestEvraz\Framework\02_Transactions\SetTransactionStatus.ltw</string>
+        <string>C:\Users\user\Desktop\PetProjects\Test-Evraz\TestEvraz\Framework\Common\ExceptionHandling\LogException.ltw</string>
+        <string>C:\Users\user\Desktop\PetProjects\Test-Evraz\TestEvraz\Framework\02_Transactions\GetTransactionData.ltw</string>
     </LastOpenedItems>
 </LTProjectResources>
