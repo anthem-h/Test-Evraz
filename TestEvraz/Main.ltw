@@ -207,22 +207,12 @@
             <IsIgnore>false</IsIgnore>
             <Components>
                 <SerializationComponent xsi:type="SerializationContainer">
-                    <ClassName>LTools.Workflow.Elements.WFTryCatch</ClassName>
+                    <ClassName>LTools.Workflow.Elements.WFTryMultiCatch</ClassName>
                     <AssemblyName>LTools.Workflow, Version=1.0.6.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
                     <Properties>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
-                            <Name>ComponentName</Name>
-                            <Value xsi:type="xsd:string">Try закрыть все приложения</Value>
-                        </SerializationItem>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
-                            <Name>Annotation</Name>
-                        </SerializationItem>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
                             <Name>Exc</Name>
-                            <Value xsi:type="xsd:string">Exception</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -235,6 +225,23 @@
                             <ListValue />
                         </SerializationItem>
                         <SerializationItem>
+                            <IsListValue>true</IsListValue>
+                            <Name>CatchPanelStates</Name>
+                            <ListValue>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>CatchPanelStates</Name>
+                                    <Value xsi:type="CatchPanelState">
+                                        <ExceptionTypeAsInt xsi:nil="true" />
+                                        <IsCollapsed>false</IsCollapsed>
+                                        <Components>
+                                            <guid>2e2d838c-8526-4460-832a-96dd3c539e9a</guid>
+                                        </Components>
+                                    </Value>
+                                </SerializationItem>
+                            </ListValue>
+                        </SerializationItem>
+                        <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>IsCatchCollapsed</Name>
                             <Value xsi:type="xsd:boolean">false</Value>
@@ -242,11 +249,16 @@
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>IsFinallyCollapsed</Name>
-                            <Value xsi:type="xsd:boolean">false</Value>
+                            <Value xsi:type="xsd:boolean">true</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>TextTag</Name>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>ComponentName</Name>
+                            <Value xsi:type="xsd:string">Try-Catch</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -258,8 +270,12 @@
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
+                            <Name>Annotation</Name>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
                             <Name>ComponentID</Name>
-                            <Value xmlns:q3="http://microsoft.com/wsdl/types/" xsi:type="q3:guid">2049d848-4509-48b9-9f21-71f825eb55d8</Value>
+                            <Value xmlns:q3="http://microsoft.com/wsdl/types/" xsi:type="q3:guid">8cfcaa58-793c-473c-9046-7db377828967</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -931,26 +947,111 @@ workbook.Dispose();</Value>
                                     <IsBreakpoint>false</IsBreakpoint>
                                     <IsIgnore>false</IsIgnore>
                                 </SerializationComponent>
+                                <SerializationComponent>
+                                    <ClassName>LTools.Data.Elements.FileSystem.WFDeleteFile</ClassName>
+                                    <AssemblyName>LTools.Data, Version=1.0.3.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+                                    <Properties>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>FileName</Name>
+                                            <Value xsi:type="xsd:string">Config["nameDownloadsFolder"].ToString().Trim() == string.Empty ? Path.Combine(Config["downloadPath"].ToString().Trim(), "Downloads_RPA") : Path.Combine(Config["downloadPath"].ToString().Trim(), Config["nameDownloadsFolder"].ToString().Trim())</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>TextTag</Name>
+                                            <Value xsi:type="xsd:string">Try</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>ComponentName</Name>
+                                            <Value xsi:type="xsd:string">Удалить файл/папку</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>WaitBefore</Name>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>WaitAfter</Name>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>Annotation</Name>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>ComponentID</Name>
+                                            <Value xmlns:q9="http://microsoft.com/wsdl/types/" xsi:type="q9:guid">a0218d14-1a87-43ab-b4c1-9469a752641f</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>ContinueOnException</Name>
+                                            <Value xsi:type="xsd:boolean">false</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>PreventLogging</Name>
+                                            <Value xsi:type="xsd:boolean">false</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>SSSuccess</Name>
+                                            <Value xsi:type="xsd:boolean">false</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>SSFail</Name>
+                                            <Value xsi:type="xsd:boolean">false</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>true</IsListValue>
+                                            <Name>NoCodeProperties</Name>
+                                            <ListValue />
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>NoCodeUsed</Name>
+                                            <Value xsi:type="xsd:boolean">false</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>IsCollapsed</Name>
+                                            <Value xsi:type="xsd:boolean">false</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>ShowAnnotation</Name>
+                                            <Value xsi:type="xsd:boolean">false</Value>
+                                        </SerializationItem>
+                                    </Properties>
+                                    <IsBreakpoint>false</IsBreakpoint>
+                                    <IsIgnore>false</IsIgnore>
+                                </SerializationComponent>
                             </Components>
                         </SerializationComponent>
                         <SerializationComponent>
-                            <ClassName>LTools.Data.Elements.FileSystem.WFDeleteFile</ClassName>
-                            <AssemblyName>LTools.Data, Version=1.0.3.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+                            <ClassName>LTools.Workflow.Elements.WFAddToLog</ClassName>
+                            <AssemblyName>LTools.Workflow, Version=1.0.6.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
                             <Properties>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
-                                    <Name>FileName</Name>
-                                    <Value xsi:type="xsd:string">Config["nameDownloadsFolder"].ToString().Trim() == string.Empty ? Path.Combine(Config["downloadPath"].ToString().Trim(), "Downloads_RPA") : Path.Combine(Config["downloadPath"].ToString().Trim(), Config["nameDownloadsFolder"].ToString().Trim())</Value>
+                                    <Name>Message</Name>
+                                    <Value xsi:type="xsd:string">"Не удалось создать результирующий Excel-файл. "+Exception.Message+" по пути: "+Exception.StackTrace</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>MessageType</Name>
+                                    <Value xsi:type="xsd:int">2</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>TextTag</Name>
-                                    <Value xsi:type="xsd:string">Try</Value>
+                                    <Value xsi:type="xsd:string">Catch</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentName</Name>
-                                    <Value xsi:type="xsd:string">Удалить файл/папку</Value>
+                                    <Value xsi:type="xsd:string">Запись в журнал (Не удалось создать Excel-файл)</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -967,7 +1068,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q9="http://microsoft.com/wsdl/types/" xsi:type="q9:guid">a0218d14-1a87-43ab-b4c1-9469a752641f</Value>
+                                    <Value xmlns:q10="http://microsoft.com/wsdl/types/" xsi:type="q10:guid">2e2d838c-8526-4460-832a-96dd3c539e9a</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -1013,6 +1114,107 @@ workbook.Dispose();</Value>
                             <IsBreakpoint>false</IsBreakpoint>
                             <IsIgnore>false</IsIgnore>
                         </SerializationComponent>
+                    </Components>
+                </SerializationComponent>
+                <SerializationComponent xsi:type="SerializationContainer">
+                    <ClassName>LTools.Workflow.Elements.WFTryCatch</ClassName>
+                    <AssemblyName>LTools.Workflow, Version=1.0.6.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+                    <Properties>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>ComponentName</Name>
+                            <Value xsi:type="xsd:string">Try закрыть все приложения</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>Annotation</Name>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>Exc</Name>
+                            <Value xsi:type="xsd:string">Exception</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>SSExc</Name>
+                            <Value xsi:type="xsd:boolean">false</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>true</IsListValue>
+                            <Name>Variables</Name>
+                            <ListValue />
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>IsCatchCollapsed</Name>
+                            <Value xsi:type="xsd:boolean">false</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>IsFinallyCollapsed</Name>
+                            <Value xsi:type="xsd:boolean">false</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>TextTag</Name>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>WaitBefore</Name>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>WaitAfter</Name>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>ComponentID</Name>
+                            <Value xmlns:q11="http://microsoft.com/wsdl/types/" xsi:type="q11:guid">2049d848-4509-48b9-9f21-71f825eb55d8</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>ContinueOnException</Name>
+                            <Value xsi:type="xsd:boolean">false</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>PreventLogging</Name>
+                            <Value xsi:type="xsd:boolean">false</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>SSSuccess</Name>
+                            <Value xsi:type="xsd:boolean">false</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>SSFail</Name>
+                            <Value xsi:type="xsd:boolean">false</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>true</IsListValue>
+                            <Name>NoCodeProperties</Name>
+                            <ListValue />
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>NoCodeUsed</Name>
+                            <Value xsi:type="xsd:boolean">false</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>IsCollapsed</Name>
+                            <Value xsi:type="xsd:boolean">false</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>ShowAnnotation</Name>
+                            <Value xsi:type="xsd:boolean">false</Value>
+                        </SerializationItem>
+                    </Properties>
+                    <IsBreakpoint>false</IsBreakpoint>
+                    <IsIgnore>false</IsIgnore>
+                    <Components>
                         <SerializationComponent>
                             <ClassName>LTools.Workflow.Elements.WFSequenceLink</ClassName>
                             <AssemblyName>LTools.Workflow, Version=1.0.6.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
@@ -1103,7 +1305,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q10="http://microsoft.com/wsdl/types/" xsi:type="q10:guid">bc2dc752-25d1-4107-a719-52ecaaa5cdf1</Value>
+                                    <Value xmlns:q12="http://microsoft.com/wsdl/types/" xsi:type="q12:guid">bc2dc752-25d1-4107-a719-52ecaaa5cdf1</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -1188,7 +1390,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q11="http://microsoft.com/wsdl/types/" xsi:type="q11:guid">4abe6270-8cec-427b-a265-7166763d46ab</Value>
+                                    <Value xmlns:q13="http://microsoft.com/wsdl/types/" xsi:type="q13:guid">4abe6270-8cec-427b-a265-7166763d46ab</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -1324,7 +1526,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q12="http://microsoft.com/wsdl/types/" xsi:type="q12:guid">4f580bde-3aca-4de9-a481-99bdf3b26299</Value>
+                                    <Value xmlns:q14="http://microsoft.com/wsdl/types/" xsi:type="q14:guid">4f580bde-3aca-4de9-a481-99bdf3b26299</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -1392,7 +1594,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>IsElseCollapsed</Name>
-                                    <Value xsi:type="xsd:boolean">false</Value>
+                                    <Value xsi:type="xsd:boolean">true</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -1414,7 +1616,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q13="http://microsoft.com/wsdl/types/" xsi:type="q13:guid">3d8a3f4e-ed8a-4db9-9b22-4e93ef78413d</Value>
+                                    <Value xmlns:q15="http://microsoft.com/wsdl/types/" xsi:type="q15:guid">3d8a3f4e-ed8a-4db9-9b22-4e93ef78413d</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -1466,13 +1668,17 @@ workbook.Dispose();</Value>
                                     <Properties>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
-                                            <Name>TextTag</Name>
-                                            <Value xsi:type="xsd:string">Then</Value>
+                                            <Name>ComponentName</Name>
+                                            <Value xsi:type="xsd:string">Выход из процесса</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
-                                            <Name>ComponentName</Name>
-                                            <Value xsi:type="xsd:string">Выход из процесса</Value>
+                                            <Name>Annotation</Name>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>TextTag</Name>
+                                            <Value xsi:type="xsd:string">Then</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -1484,12 +1690,8 @@ workbook.Dispose();</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
-                                            <Name>Annotation</Name>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q14="http://microsoft.com/wsdl/types/" xsi:type="q14:guid">b6c33da0-6e9d-4bf4-94fe-cbdadf7fa4cc</Value>
+                                            <Value xmlns:q16="http://microsoft.com/wsdl/types/" xsi:type="q16:guid">b6c33da0-6e9d-4bf4-94fe-cbdadf7fa4cc</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -1598,7 +1800,7 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q15="http://microsoft.com/wsdl/types/" xsi:type="q15:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
+                    <Value xmlns:q17="http://microsoft.com/wsdl/types/" xsi:type="q17:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -1650,15 +1852,6 @@ workbook.Dispose();</Value>
                     <Properties>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
-                            <Name>ComponentName</Name>
-                            <Value xsi:type="xsd:string">Должен остановиться</Value>
-                        </SerializationItem>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
-                            <Name>Annotation</Name>
-                        </SerializationItem>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
                             <Name>Text</Name>
                             <Value xsi:type="xsd:string">ShouldStop</Value>
                         </SerializationItem>
@@ -1674,6 +1867,11 @@ workbook.Dispose();</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
+                            <Name>ComponentName</Name>
+                            <Value xsi:type="xsd:string">Должен остановиться</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
                             <Name>WaitBefore</Name>
                         </SerializationItem>
                         <SerializationItem>
@@ -1682,8 +1880,12 @@ workbook.Dispose();</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
+                            <Name>Annotation</Name>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
                             <Name>ComponentID</Name>
-                            <Value xmlns:q16="http://microsoft.com/wsdl/types/" xsi:type="q16:guid">110614a7-9046-49df-84ef-74070f635d70</Value>
+                            <Value xmlns:q18="http://microsoft.com/wsdl/types/" xsi:type="q18:guid">110614a7-9046-49df-84ef-74070f635d70</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -1772,7 +1974,7 @@ workbook.Dispose();</Value>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>ComponentID</Name>
-                            <Value xmlns:q17="http://microsoft.com/wsdl/types/" xsi:type="q17:guid">0f065567-5ea8-4753-b811-0b9c5918015c</Value>
+                            <Value xmlns:q19="http://microsoft.com/wsdl/types/" xsi:type="q19:guid">0f065567-5ea8-4753-b811-0b9c5918015c</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -1857,7 +2059,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q18="http://microsoft.com/wsdl/types/" xsi:type="q18:guid">998f2c2b-7ef7-42e7-8545-fd03c59c4d54</Value>
+                                    <Value xmlns:q20="http://microsoft.com/wsdl/types/" xsi:type="q20:guid">998f2c2b-7ef7-42e7-8545-fd03c59c4d54</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -1942,7 +2144,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q19="http://microsoft.com/wsdl/types/" xsi:type="q19:guid">0c4c939f-7a87-4ca4-ab59-041815cd23b8</Value>
+                                    <Value xmlns:q21="http://microsoft.com/wsdl/types/" xsi:type="q21:guid">0c4c939f-7a87-4ca4-ab59-041815cd23b8</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -2042,7 +2244,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q20="http://microsoft.com/wsdl/types/" xsi:type="q20:guid">1c50d635-f5ae-43fc-a03c-0749a5196a88</Value>
+                                    <Value xmlns:q22="http://microsoft.com/wsdl/types/" xsi:type="q22:guid">1c50d635-f5ae-43fc-a03c-0749a5196a88</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -2233,7 +2435,7 @@ workbook.Dispose();</Value>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q21="http://microsoft.com/wsdl/types/" xsi:type="q21:guid">7a5dad1d-c2df-49d4-b617-e0a3cba131f0</Value>
+                                            <Value xmlns:q23="http://microsoft.com/wsdl/types/" xsi:type="q23:guid">7a5dad1d-c2df-49d4-b617-e0a3cba131f0</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -2318,7 +2520,7 @@ workbook.Dispose();</Value>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q22="http://microsoft.com/wsdl/types/" xsi:type="q22:guid">0d40ea82-e5a9-48c1-bea9-6b27b35564f8</Value>
+                                            <Value xmlns:q24="http://microsoft.com/wsdl/types/" xsi:type="q24:guid">0d40ea82-e5a9-48c1-bea9-6b27b35564f8</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -2403,7 +2605,7 @@ workbook.Dispose();</Value>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q23="http://microsoft.com/wsdl/types/" xsi:type="q23:guid">c7b49c86-f468-4a85-85bd-92da79577061</Value>
+                                            <Value xmlns:q25="http://microsoft.com/wsdl/types/" xsi:type="q25:guid">c7b49c86-f468-4a85-85bd-92da79577061</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -2510,7 +2712,7 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q24="http://microsoft.com/wsdl/types/" xsi:type="q24:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
+                    <Value xmlns:q26="http://microsoft.com/wsdl/types/" xsi:type="q26:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -2609,7 +2811,7 @@ workbook.Dispose();</Value>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>ComponentID</Name>
-                            <Value xmlns:q25="http://microsoft.com/wsdl/types/" xsi:type="q25:guid">68efb713-36ad-4f4a-8cf3-686b4afbedde</Value>
+                            <Value xmlns:q27="http://microsoft.com/wsdl/types/" xsi:type="q27:guid">68efb713-36ad-4f4a-8cf3-686b4afbedde</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -2660,16 +2862,6 @@ workbook.Dispose();</Value>
                             <AssemblyName>LTools.Workflow, Version=1.0.6.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
                             <Properties>
                                 <SerializationItem>
-                                    <IsListValue>false</IsListValue>
-                                    <Name>ComponentName</Name>
-                                    <Value xsi:type="xsd:string">Множественное присвоение</Value>
-                                </SerializationItem>
-                                <SerializationItem>
-                                    <IsListValue>false</IsListValue>
-                                    <Name>Annotation</Name>
-                                    <Value xsi:type="xsd:string">Путь до конфигурационного файла, наименования страниц в этом файле</Value>
-                                </SerializationItem>
-                                <SerializationItem>
                                     <IsListValue>true</IsListValue>
                                     <Name>Items</Name>
                                     <ListValue>
@@ -2702,6 +2894,11 @@ workbook.Dispose();</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
+                                    <Name>ComponentName</Name>
+                                    <Value xsi:type="xsd:string">Множественное присвоение</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
                                     <Name>WaitBefore</Name>
                                 </SerializationItem>
                                 <SerializationItem>
@@ -2710,8 +2907,13 @@ workbook.Dispose();</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
+                                    <Name>Annotation</Name>
+                                    <Value xsi:type="xsd:string">Путь до конфигурационного файла, наименования страниц в этом файле</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q26="http://microsoft.com/wsdl/types/" xsi:type="q26:guid">f55c6208-fe7f-49c0-abe2-ec4ea34027c9</Value>
+                                    <Value xmlns:q28="http://microsoft.com/wsdl/types/" xsi:type="q28:guid">f55c6208-fe7f-49c0-abe2-ec4ea34027c9</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -2796,7 +2998,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q27="http://microsoft.com/wsdl/types/" xsi:type="q27:guid">e713a1f9-04d8-49e7-8726-3f1d54e94f07</Value>
+                                    <Value xmlns:q29="http://microsoft.com/wsdl/types/" xsi:type="q29:guid">e713a1f9-04d8-49e7-8726-3f1d54e94f07</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -2887,7 +3089,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q28="http://microsoft.com/wsdl/types/" xsi:type="q28:guid">f2d0ef0c-a3e9-474a-b661-51219a7c2430</Value>
+                                    <Value xmlns:q30="http://microsoft.com/wsdl/types/" xsi:type="q30:guid">f2d0ef0c-a3e9-474a-b661-51219a7c2430</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -2972,7 +3174,7 @@ workbook.Dispose();</Value>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q29="http://microsoft.com/wsdl/types/" xsi:type="q29:guid">554b7009-3719-4524-99c5-69ebc1670ecd</Value>
+                                            <Value xmlns:q31="http://microsoft.com/wsdl/types/" xsi:type="q31:guid">554b7009-3719-4524-99c5-69ebc1670ecd</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -3130,7 +3332,7 @@ workbook.Dispose();</Value>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q30="http://microsoft.com/wsdl/types/" xsi:type="q30:guid">77fd0661-5203-4ab1-b320-577a165d49ba</Value>
+                                            <Value xmlns:q32="http://microsoft.com/wsdl/types/" xsi:type="q32:guid">77fd0661-5203-4ab1-b320-577a165d49ba</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -3223,7 +3425,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q31="http://microsoft.com/wsdl/types/" xsi:type="q31:guid">96dd9368-b78f-4eb9-b6ba-c16356ddb72d</Value>
+                                    <Value xmlns:q33="http://microsoft.com/wsdl/types/" xsi:type="q33:guid">96dd9368-b78f-4eb9-b6ba-c16356ddb72d</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -3316,7 +3518,7 @@ workbook.Dispose();</Value>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q32="http://microsoft.com/wsdl/types/" xsi:type="q32:guid">d96c26f9-9166-492c-9e4a-cb641b34468f</Value>
+                                            <Value xmlns:q34="http://microsoft.com/wsdl/types/" xsi:type="q34:guid">d96c26f9-9166-492c-9e4a-cb641b34468f</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -3454,7 +3656,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q33="http://microsoft.com/wsdl/types/" xsi:type="q33:guid">25777ed9-b1fa-4a83-9e04-e7a3569f9cf4</Value>
+                                    <Value xmlns:q35="http://microsoft.com/wsdl/types/" xsi:type="q35:guid">25777ed9-b1fa-4a83-9e04-e7a3569f9cf4</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -3590,7 +3792,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q34="http://microsoft.com/wsdl/types/" xsi:type="q34:guid">0cb9bd82-0f26-4da7-afb2-2545b6f606a2</Value>
+                                    <Value xmlns:q36="http://microsoft.com/wsdl/types/" xsi:type="q36:guid">0cb9bd82-0f26-4da7-afb2-2545b6f606a2</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -3676,7 +3878,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q35="http://microsoft.com/wsdl/types/" xsi:type="q35:guid">fc3c8127-e511-4cec-b45d-03b2cf7887b0</Value>
+                                    <Value xmlns:q37="http://microsoft.com/wsdl/types/" xsi:type="q37:guid">fc3c8127-e511-4cec-b45d-03b2cf7887b0</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -3779,7 +3981,7 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q36="http://microsoft.com/wsdl/types/" xsi:type="q36:guid">d2037653-f35f-4842-8d37-b38d4c67b1ec</Value>
+                    <Value xmlns:q38="http://microsoft.com/wsdl/types/" xsi:type="q38:guid">d2037653-f35f-4842-8d37-b38d4c67b1ec</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -3860,7 +4062,7 @@ workbook.Dispose();</Value>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>ComponentID</Name>
-                            <Value xmlns:q37="http://microsoft.com/wsdl/types/" xsi:type="q37:guid">e025cb3f-32c0-4e58-af30-6420f93e88a9</Value>
+                            <Value xmlns:q39="http://microsoft.com/wsdl/types/" xsi:type="q39:guid">e025cb3f-32c0-4e58-af30-6420f93e88a9</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -3961,7 +4163,7 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q38="http://microsoft.com/wsdl/types/" xsi:type="q38:guid">de3203b3-288c-4394-942d-d4861d4cd039</Value>
+                    <Value xmlns:q40="http://microsoft.com/wsdl/types/" xsi:type="q40:guid">de3203b3-288c-4394-942d-d4861d4cd039</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -4057,7 +4259,7 @@ workbook.Dispose();</Value>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>ComponentID</Name>
-                            <Value xmlns:q39="http://microsoft.com/wsdl/types/" xsi:type="q39:guid">0650d4ca-545a-4519-b604-6c62d67aeddc</Value>
+                            <Value xmlns:q41="http://microsoft.com/wsdl/types/" xsi:type="q41:guid">0650d4ca-545a-4519-b604-6c62d67aeddc</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -4165,7 +4367,7 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q40="http://microsoft.com/wsdl/types/" xsi:type="q40:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
+                    <Value xmlns:q42="http://microsoft.com/wsdl/types/" xsi:type="q42:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -4244,7 +4446,7 @@ workbook.Dispose();</Value>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>ComponentID</Name>
-                            <Value xmlns:q41="http://microsoft.com/wsdl/types/" xsi:type="q41:guid">3eeb25b0-c998-4eb1-81f0-89fd63c88c95</Value>
+                            <Value xmlns:q43="http://microsoft.com/wsdl/types/" xsi:type="q43:guid">3eeb25b0-c998-4eb1-81f0-89fd63c88c95</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -4343,7 +4545,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q42="http://microsoft.com/wsdl/types/" xsi:type="q42:guid">dfab851b-dcf9-44dc-88b1-a266c1873952</Value>
+                                    <Value xmlns:q44="http://microsoft.com/wsdl/types/" xsi:type="q44:guid">dfab851b-dcf9-44dc-88b1-a266c1873952</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -4428,7 +4630,7 @@ workbook.Dispose();</Value>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q43="http://microsoft.com/wsdl/types/" xsi:type="q43:guid">ea412e54-367b-426e-beea-c7c1807435e1</Value>
+                                            <Value xmlns:q45="http://microsoft.com/wsdl/types/" xsi:type="q45:guid">ea412e54-367b-426e-beea-c7c1807435e1</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -4513,7 +4715,7 @@ workbook.Dispose();</Value>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q44="http://microsoft.com/wsdl/types/" xsi:type="q44:guid">cbd82766-6346-451d-80d9-c925d7780a0f</Value>
+                                            <Value xmlns:q46="http://microsoft.com/wsdl/types/" xsi:type="q46:guid">cbd82766-6346-451d-80d9-c925d7780a0f</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -4693,7 +4895,7 @@ workbook.Dispose();</Value>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q45="http://microsoft.com/wsdl/types/" xsi:type="q45:guid">eee51745-c8db-4a9d-8c24-f7e8f4daef3a</Value>
+                                            <Value xmlns:q47="http://microsoft.com/wsdl/types/" xsi:type="q47:guid">eee51745-c8db-4a9d-8c24-f7e8f4daef3a</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -4862,7 +5064,7 @@ workbook.Dispose();</Value>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q46="http://microsoft.com/wsdl/types/" xsi:type="q46:guid">70a4609f-31b6-4e91-9668-5b7cb7d3fd19</Value>
+                                            <Value xmlns:q48="http://microsoft.com/wsdl/types/" xsi:type="q48:guid">70a4609f-31b6-4e91-9668-5b7cb7d3fd19</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -4962,7 +5164,7 @@ workbook.Dispose();</Value>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q47="http://microsoft.com/wsdl/types/" xsi:type="q47:guid">05013137-5276-456d-9eec-a0b3b4834b39</Value>
+                                            <Value xmlns:q49="http://microsoft.com/wsdl/types/" xsi:type="q49:guid">05013137-5276-456d-9eec-a0b3b4834b39</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -5164,7 +5366,7 @@ workbook.Dispose();</Value>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
                                                     <Name>ComponentID</Name>
-                                                    <Value xmlns:q48="http://microsoft.com/wsdl/types/" xsi:type="q48:guid">f63cf0fc-2e79-42c8-ace5-b746ac02be4a</Value>
+                                                    <Value xmlns:q50="http://microsoft.com/wsdl/types/" xsi:type="q50:guid">f63cf0fc-2e79-42c8-ace5-b746ac02be4a</Value>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
@@ -5249,7 +5451,7 @@ workbook.Dispose();</Value>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
                                                     <Name>ComponentID</Name>
-                                                    <Value xmlns:q49="http://microsoft.com/wsdl/types/" xsi:type="q49:guid">7b2a7bae-6123-43cf-b31c-401ebead9c4e</Value>
+                                                    <Value xmlns:q51="http://microsoft.com/wsdl/types/" xsi:type="q51:guid">7b2a7bae-6123-43cf-b31c-401ebead9c4e</Value>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
@@ -5350,7 +5552,7 @@ workbook.Dispose();</Value>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q50="http://microsoft.com/wsdl/types/" xsi:type="q50:guid">f3999daa-5072-42dd-a677-241c07b2f39b</Value>
+                                            <Value xmlns:q52="http://microsoft.com/wsdl/types/" xsi:type="q52:guid">f3999daa-5072-42dd-a677-241c07b2f39b</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -5435,7 +5637,7 @@ workbook.Dispose();</Value>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
                                                     <Name>ComponentID</Name>
-                                                    <Value xmlns:q51="http://microsoft.com/wsdl/types/" xsi:type="q51:guid">ee627ebd-1ff3-48ea-b2e3-92af68c7f989</Value>
+                                                    <Value xmlns:q53="http://microsoft.com/wsdl/types/" xsi:type="q53:guid">ee627ebd-1ff3-48ea-b2e3-92af68c7f989</Value>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
@@ -5535,7 +5737,7 @@ workbook.Dispose();</Value>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
                                                     <Name>ComponentID</Name>
-                                                    <Value xmlns:q52="http://microsoft.com/wsdl/types/" xsi:type="q52:guid">286bb54f-75a1-4e49-87e2-dfd3e9e0091e</Value>
+                                                    <Value xmlns:q54="http://microsoft.com/wsdl/types/" xsi:type="q54:guid">286bb54f-75a1-4e49-87e2-dfd3e9e0091e</Value>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
@@ -5737,7 +5939,7 @@ workbook.Dispose();</Value>
                                                         <SerializationItem>
                                                             <IsListValue>false</IsListValue>
                                                             <Name>ComponentID</Name>
-                                                            <Value xmlns:q53="http://microsoft.com/wsdl/types/" xsi:type="q53:guid">4e41ae4e-19a1-462f-b2e2-6b592cd28c32</Value>
+                                                            <Value xmlns:q55="http://microsoft.com/wsdl/types/" xsi:type="q55:guid">4e41ae4e-19a1-462f-b2e2-6b592cd28c32</Value>
                                                         </SerializationItem>
                                                         <SerializationItem>
                                                             <IsListValue>false</IsListValue>
@@ -5822,7 +6024,7 @@ workbook.Dispose();</Value>
                                                         <SerializationItem>
                                                             <IsListValue>false</IsListValue>
                                                             <Name>ComponentID</Name>
-                                                            <Value xmlns:q54="http://microsoft.com/wsdl/types/" xsi:type="q54:guid">30b409f6-c895-4a60-8d18-a34d2f2767c1</Value>
+                                                            <Value xmlns:q56="http://microsoft.com/wsdl/types/" xsi:type="q56:guid">30b409f6-c895-4a60-8d18-a34d2f2767c1</Value>
                                                         </SerializationItem>
                                                         <SerializationItem>
                                                             <IsListValue>false</IsListValue>
@@ -5909,7 +6111,7 @@ workbook.Dispose();</Value>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
                                                     <Name>ComponentID</Name>
-                                                    <Value xmlns:q55="http://microsoft.com/wsdl/types/" xsi:type="q55:guid">faf2ecd8-160a-4e20-8e70-ac96fdccf6ed</Value>
+                                                    <Value xmlns:q57="http://microsoft.com/wsdl/types/" xsi:type="q57:guid">faf2ecd8-160a-4e20-8e70-ac96fdccf6ed</Value>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
@@ -6009,7 +6211,7 @@ workbook.Dispose();</Value>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
                                                     <Name>ComponentID</Name>
-                                                    <Value xmlns:q56="http://microsoft.com/wsdl/types/" xsi:type="q56:guid">23b2de8f-b1b5-4086-b303-7e60d58eebf5</Value>
+                                                    <Value xmlns:q58="http://microsoft.com/wsdl/types/" xsi:type="q58:guid">23b2de8f-b1b5-4086-b303-7e60d58eebf5</Value>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
@@ -6211,7 +6413,7 @@ workbook.Dispose();</Value>
                                                         <SerializationItem>
                                                             <IsListValue>false</IsListValue>
                                                             <Name>ComponentID</Name>
-                                                            <Value xmlns:q57="http://microsoft.com/wsdl/types/" xsi:type="q57:guid">f535b889-0fb7-449b-8436-c224e97dcb9d</Value>
+                                                            <Value xmlns:q59="http://microsoft.com/wsdl/types/" xsi:type="q59:guid">f535b889-0fb7-449b-8436-c224e97dcb9d</Value>
                                                         </SerializationItem>
                                                         <SerializationItem>
                                                             <IsListValue>false</IsListValue>
@@ -6296,7 +6498,7 @@ workbook.Dispose();</Value>
                                                         <SerializationItem>
                                                             <IsListValue>false</IsListValue>
                                                             <Name>ComponentID</Name>
-                                                            <Value xmlns:q58="http://microsoft.com/wsdl/types/" xsi:type="q58:guid">04a40bc1-42ac-4685-96bf-f3a829429c65</Value>
+                                                            <Value xmlns:q60="http://microsoft.com/wsdl/types/" xsi:type="q60:guid">04a40bc1-42ac-4685-96bf-f3a829429c65</Value>
                                                         </SerializationItem>
                                                         <SerializationItem>
                                                             <IsListValue>false</IsListValue>
@@ -6387,12 +6589,12 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q59="http://microsoft.com/wsdl/types/" xsi:type="q59:guid">6cbd92c9-7c1a-4811-982c-51f241f22563</Value>
+                    <Value xmlns:q61="http://microsoft.com/wsdl/types/" xsi:type="q61:guid">6cbd92c9-7c1a-4811-982c-51f241f22563</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q60="http://microsoft.com/wsdl/types/" xsi:type="q60:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
+                    <Value xmlns:q62="http://microsoft.com/wsdl/types/" xsi:type="q62:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -6448,7 +6650,7 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q61="http://microsoft.com/wsdl/types/" xsi:type="q61:guid">32f7cf30-6f7f-4076-a224-dcb90e2993f7</Value>
+                    <Value xmlns:q63="http://microsoft.com/wsdl/types/" xsi:type="q63:guid">32f7cf30-6f7f-4076-a224-dcb90e2993f7</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -6548,12 +6750,12 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q62="http://microsoft.com/wsdl/types/" xsi:type="q62:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
+                    <Value xmlns:q64="http://microsoft.com/wsdl/types/" xsi:type="q64:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q63="http://microsoft.com/wsdl/types/" xsi:type="q63:guid">bc3f3f99-3536-4a79-acc7-478f139c5d4e</Value>
+                    <Value xmlns:q65="http://microsoft.com/wsdl/types/" xsi:type="q65:guid">bc3f3f99-3536-4a79-acc7-478f139c5d4e</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -6609,7 +6811,7 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q64="http://microsoft.com/wsdl/types/" xsi:type="q64:guid">0e848d0e-4c49-48ab-a839-3478012c6274</Value>
+                    <Value xmlns:q66="http://microsoft.com/wsdl/types/" xsi:type="q66:guid">0e848d0e-4c49-48ab-a839-3478012c6274</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -6693,7 +6895,7 @@ workbook.Dispose();</Value>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>ComponentID</Name>
-                            <Value xmlns:q65="http://microsoft.com/wsdl/types/" xsi:type="q65:guid">f67c598e-3bad-49ec-bf33-6626907aaacd</Value>
+                            <Value xmlns:q67="http://microsoft.com/wsdl/types/" xsi:type="q67:guid">f67c598e-3bad-49ec-bf33-6626907aaacd</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -6794,12 +6996,12 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q66="http://microsoft.com/wsdl/types/" xsi:type="q66:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
+                    <Value xmlns:q68="http://microsoft.com/wsdl/types/" xsi:type="q68:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q67="http://microsoft.com/wsdl/types/" xsi:type="q67:guid">bc3f3f99-3536-4a79-acc7-478f139c5d4e</Value>
+                    <Value xmlns:q69="http://microsoft.com/wsdl/types/" xsi:type="q69:guid">bc3f3f99-3536-4a79-acc7-478f139c5d4e</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -6855,7 +7057,7 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q68="http://microsoft.com/wsdl/types/" xsi:type="q68:guid">268cc9bc-ff7a-4102-ae1b-bbaf614f2023</Value>
+                    <Value xmlns:q70="http://microsoft.com/wsdl/types/" xsi:type="q70:guid">268cc9bc-ff7a-4102-ae1b-bbaf614f2023</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -6939,7 +7141,7 @@ workbook.Dispose();</Value>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>ComponentID</Name>
-                            <Value xmlns:q69="http://microsoft.com/wsdl/types/" xsi:type="q69:guid">ff652c71-3598-4371-825a-9604058d54e4</Value>
+                            <Value xmlns:q71="http://microsoft.com/wsdl/types/" xsi:type="q71:guid">ff652c71-3598-4371-825a-9604058d54e4</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -7023,12 +7225,12 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q70="http://microsoft.com/wsdl/types/" xsi:type="q70:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
+                    <Value xmlns:q72="http://microsoft.com/wsdl/types/" xsi:type="q72:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q71="http://microsoft.com/wsdl/types/" xsi:type="q71:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
+                    <Value xmlns:q73="http://microsoft.com/wsdl/types/" xsi:type="q73:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -7084,7 +7286,7 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q72="http://microsoft.com/wsdl/types/" xsi:type="q72:guid">b9b53c0b-1586-4504-a06f-215dba0a42b5</Value>
+                    <Value xmlns:q74="http://microsoft.com/wsdl/types/" xsi:type="q74:guid">b9b53c0b-1586-4504-a06f-215dba0a42b5</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -7167,12 +7369,12 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q73="http://microsoft.com/wsdl/types/" xsi:type="q73:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
+                    <Value xmlns:q75="http://microsoft.com/wsdl/types/" xsi:type="q75:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q74="http://microsoft.com/wsdl/types/" xsi:type="q74:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
+                    <Value xmlns:q76="http://microsoft.com/wsdl/types/" xsi:type="q76:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -7228,7 +7430,7 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q75="http://microsoft.com/wsdl/types/" xsi:type="q75:guid">eab27d53-3d6b-400d-8ac7-a90952fb5e50</Value>
+                    <Value xmlns:q77="http://microsoft.com/wsdl/types/" xsi:type="q77:guid">eab27d53-3d6b-400d-8ac7-a90952fb5e50</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -7328,12 +7530,12 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q76="http://microsoft.com/wsdl/types/" xsi:type="q76:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
+                    <Value xmlns:q78="http://microsoft.com/wsdl/types/" xsi:type="q78:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q77="http://microsoft.com/wsdl/types/" xsi:type="q77:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
+                    <Value xmlns:q79="http://microsoft.com/wsdl/types/" xsi:type="q79:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -7389,7 +7591,7 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q78="http://microsoft.com/wsdl/types/" xsi:type="q78:guid">8cfcac77-c090-4084-8740-9683771760ca</Value>
+                    <Value xmlns:q80="http://microsoft.com/wsdl/types/" xsi:type="q80:guid">8cfcac77-c090-4084-8740-9683771760ca</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -7489,12 +7691,12 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q79="http://microsoft.com/wsdl/types/" xsi:type="q79:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
+                    <Value xmlns:q81="http://microsoft.com/wsdl/types/" xsi:type="q81:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q80="http://microsoft.com/wsdl/types/" xsi:type="q80:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
+                    <Value xmlns:q82="http://microsoft.com/wsdl/types/" xsi:type="q82:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -7550,7 +7752,7 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q81="http://microsoft.com/wsdl/types/" xsi:type="q81:guid">a8c3cf81-e006-46e3-8fd8-3d47b93046c8</Value>
+                    <Value xmlns:q83="http://microsoft.com/wsdl/types/" xsi:type="q83:guid">a8c3cf81-e006-46e3-8fd8-3d47b93046c8</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -7650,12 +7852,12 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q82="http://microsoft.com/wsdl/types/" xsi:type="q82:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
+                    <Value xmlns:q84="http://microsoft.com/wsdl/types/" xsi:type="q84:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q83="http://microsoft.com/wsdl/types/" xsi:type="q83:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
+                    <Value xmlns:q85="http://microsoft.com/wsdl/types/" xsi:type="q85:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -7711,7 +7913,7 @@ workbook.Dispose();</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q84="http://microsoft.com/wsdl/types/" xsi:type="q84:guid">1c2f7a25-0663-490c-95dd-268bb285fd24</Value>
+                    <Value xmlns:q86="http://microsoft.com/wsdl/types/" xsi:type="q86:guid">1c2f7a25-0663-490c-95dd-268bb285fd24</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
