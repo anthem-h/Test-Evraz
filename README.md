@@ -7,7 +7,7 @@
 
 ## Пример результата
 <p align="center">
-  <img src="result.jpg" alt="Итоговый excel-файл">
+  <img src="result.png" alt="Итоговый excel-файл">
 </p>
 
 ## Архитектура решения (Dispatcher, Performer)
