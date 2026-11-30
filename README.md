@@ -14,5 +14,8 @@
 - Финал — `ClosedXML`, единый файл результата, очистка папки загрузок.
 
 **Запуск:** клонировать репозиторий → настроить `Config.xlsx` → проверить Primo Studio и расширение в Chrome → запустить `Main.ltw` → забрать результат по `resultFilePath`.
+```bash
+https://github.com/anthem-h/Test-Evraz
+```
 
 **Стек:** Primo Studio, REFramework (Excel), Chrome, MS Excel. Документация — `Техническая_документация_RPA.docx`.
