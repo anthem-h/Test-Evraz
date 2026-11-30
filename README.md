@@ -2,6 +2,11 @@
 
 **Задача:** RPA-процесс на Primo Studio (шаблон REFramework) для поиска выписок на портале ФНС (egrul.nalog.ru) по ИНН и формирования итогового Excel-отчёта.
 
+## Схема процесса
+<p align="center">
+  <img src="scheme.png" alt="Схема">
+</p>
+
 **Архитектура:**
 1. **Инициализация** — чтение `Data/Config.xlsx`, подготовка данных.
 2. **Web** — поиск на egrul.nalog.ru, загрузка выписок в `Downloads_RPA` и раскладка по папкам.
@@ -17,5 +22,10 @@
 ```bash
 https://github.com/anthem-h/Test-Evraz
 ```
+
+## Пример результата
+<p align="center">
+  <img src="result.jpg" alt="Итоговый excel-файл">
+</p>
 
 **Стек:** Primo Studio, REFramework (Excel), Chrome, MS Excel. Документация — `Техническая_документация_RPA.docx`.
