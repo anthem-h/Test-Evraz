@@ -1,7 +1,10 @@
 # Тестовое задание для компании «Евраз»
 
-## 🗺 Схема процесса (State Machine: Dispatcher — Performer)
+## Схема процесса (State Machine: Dispatcher — Performer)
 ![Схема State Machine](scheme.png)
+
+## Пример итогового результата
+![Результат](result.jpg)
 
 ## 1. Архитектура решения
 
