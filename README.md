@@ -1,6 +1,6 @@
 # Тестовое задание для компании «Евраз»
 
-## Схема процесса (State Machine: Dispatcher — Performer)
+## Схема процесса
 ![Схема State Machine](scheme.png)
 
 ## Пример итогового результата
