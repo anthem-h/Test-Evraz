@@ -2,12 +2,12 @@
 
 ## Схема процесса
 <p align="center">
-  <img src="scheme.png" alt="Схема" width="400">
+  <img src="scheme.png" alt="Схема">
 </p>
 
 ## Пример результата
 <p align="center">
-  <img src="result.jpg" alt="Итоговый excel-файл" width="400">
+  <img src="result.jpg" alt="Итоговый excel-файл">
 </p>
 
 ## Архитектура решения (Dispatcher, Performer)
