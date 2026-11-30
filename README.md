@@ -25,7 +25,7 @@ https://github.com/anthem-h/Test-Evraz.git
 
 ## Пример результата
 <p align="center">
-  <img src="result.jpg" alt="Итоговый excel-файл">
+  <img src="result.png" alt="Итоговый excel-файл">
 </p>
 
 **Стек:** Primo Studio, REFramework (Excel), Chrome, MS Excel. Документация — `Техническая_документация_RPA.docx`.
