@@ -1,10 +1,14 @@
 # Тестовое задание для компании «Евраз»
 
 ## Схема процесса
-<div align="center">![Схема](scheme.png)</div>
+<p align="center">
+  <img src="scheme.png" alt="Схема" width="400">
+</p>
 
 ## Пример результата
-<div align="center">![Результат](result.jpg)</div>
+<p align="center">
+  <img src="result.jpg" alt="Итоговый excel-файл" width="400">
+</p>
 
 ## Архитектура решения (Dispatcher, Performer)
 
