@@ -662,7 +662,7 @@
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentName</Name>
-                    <Value xsi:type="xsd:string">Увеличить значение номер транзакции</Value>
+                    <Value xsi:type="xsd:string">Увеличить значение номера транзакции</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -774,7 +774,7 @@
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>ComponentName</Name>
-                            <Value xsi:type="xsd:string">Увеличить значение номер транзакции</Value>
+                            <Value xsi:type="xsd:string">Увеличить значение номера транзакции</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>

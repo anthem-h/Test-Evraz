@@ -229,7 +229,7 @@
                                 <Value xsi:type="ScriptVariable">
                                     <Name>listProcesses</Name>
                                     <Group />
-                                    <DefaultValue xsi:type="xsd:string">Config["listProcesses"].ToString().Trim().Split(';').ToList().Select(el =&gt; el.Trim())</DefaultValue>
+                                    <DefaultValue xsi:type="xsd:string">listProcesses</DefaultValue>
                                     <DataTypeString>System.Collections.Generic.List&lt;System.String&gt;</DataTypeString>
                                     <Direction>IN</Direction>
                                 </Value>
@@ -314,6 +314,12 @@
             <Name>Config</Name>
             <Group />
             <DataTypeString>System.Collections.Generic.Dictionary&lt;System.String,System.Object&gt;</DataTypeString>
+            <Direction>IN</Direction>
+        </ScriptVariable>
+        <ScriptVariable>
+            <Name>listProcesses</Name>
+            <Group />
+            <DataTypeString>List&lt;String&gt;</DataTypeString>
             <Direction>IN</Direction>
         </ScriptVariable>
     </Arguments>

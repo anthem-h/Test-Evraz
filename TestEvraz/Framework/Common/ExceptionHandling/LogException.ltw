@@ -222,7 +222,7 @@
                                     <Value xsi:type="MultipleAssignItem">
                                         <Variable>logFilePath</Variable>
                                         <IsNoCodeVariable>false</IsNoCodeVariable>
-                                        <Assign>Path.Combine(pathExceptions, nameLog);</Assign>
+                                        <Assign>Path.Combine(pathExceptions, nameLog + ".txt");</Assign>
                                         <IsNoCodeAssign>false</IsNoCodeAssign>
                                     </Value>
                                 </SerializationItem>

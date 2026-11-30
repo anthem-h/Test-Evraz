@@ -8,8 +8,12 @@
     <LastOpenedItems>
         <string>C:\Users\user\Desktop\PetProjects\Test-Evraz\TestEvraz\Main.ltw</string>
         <string>C:\Users\user\Desktop\PetProjects\Test-Evraz\TestEvraz\Framework\01_Init\InitApplications.ltw</string>
-        <string>C:\Users\user\Desktop\PetProjects\Test-Evraz\TestEvraz\Framework\02_Transactions\SetTransactionStatus.ltw</string>
-        <string>C:\Users\user\Desktop\PetProjects\Test-Evraz\TestEvraz\Framework\Common\ExceptionHandling\LogException.ltw</string>
+        <string>C:\Users\user\Desktop\PetProjects\Test-Evraz\TestEvraz\Framework\04_End\CloseAllApplications.ltw</string>
         <string>C:\Users\user\Desktop\PetProjects\Test-Evraz\TestEvraz\Framework\02_Transactions\GetTransactionData.ltw</string>
+        <string>C:\Users\user\Desktop\PetProjects\Test-Evraz\TestEvraz\Framework\02_Transactions\SetTransactionStatus.ltw</string>
+        <string>C:\Users\user\Desktop\PetProjects\Test-Evraz\TestEvraz\Framework\Common\KillAllProcesses.ltw</string>
+        <string>C:\Users\user\Desktop\PetProjects\Test-Evraz\TestEvraz\Framework\03_Process\StageWeb\Download.ltw</string>
+        <string>C:\Users\user\Desktop\PetProjects\Test-Evraz\TestEvraz\Framework\Common\ExceptionHandling\LogException.ltw</string>
+        <string>C:\Users\user\Desktop\PetProjects\Test-Evraz\TestEvraz\Framework\02_Transactions\RetryCurrentTransaction.ltw</string>
     </LastOpenedItems>
 </LTProjectResources>
