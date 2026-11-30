@@ -20,7 +20,7 @@
 
 **Запуск:** клонировать репозиторий → настроить `Config.xlsx` → проверить Primo Studio и расширение в Chrome → запустить `Main.ltw` → забрать результат по `resultFilePath`.
 ```bash
-https://github.com/anthem-h/Test-Evraz
+https://github.com/anthem-h/Test-Evraz.git
 ```
 
 ## Пример результата
