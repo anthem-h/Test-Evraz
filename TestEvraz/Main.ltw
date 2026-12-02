@@ -38,7 +38,7 @@
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>Y</Name>
-                    <Value xsi:type="xsd:double">112.10666666666668</Value>
+                    <Value xsi:type="xsd:double">136.52166666666668</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -122,12 +122,12 @@
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>X</Name>
-                    <Value xsi:type="xsd:double">124.15500000000003</Value>
+                    <Value xsi:type="xsd:double">187.3772222222222</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>Y</Name>
-                    <Value xsi:type="xsd:double">738.43666666666672</Value>
+                    <Value xsi:type="xsd:double">776.35333333333347</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -1778,17 +1778,13 @@
                                     <Properties>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
-                                            <Name>ComponentName</Name>
-                                            <Value xsi:type="xsd:string">Выход из процесса</Value>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>Annotation</Name>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
                                             <Name>TextTag</Name>
                                             <Value xsi:type="xsd:string">Then</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>ComponentName</Name>
+                                            <Value xsi:type="xsd:string">Выход из процесса</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -1797,6 +1793,10 @@
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>WaitAfter</Name>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>Annotation</Name>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -1962,15 +1962,6 @@
                     <Properties>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
-                            <Name>ComponentName</Name>
-                            <Value xsi:type="xsd:string">Должен остановиться</Value>
-                        </SerializationItem>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
-                            <Name>Annotation</Name>
-                        </SerializationItem>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
                             <Name>Text</Name>
                             <Value xsi:type="xsd:string">ShouldStop</Value>
                         </SerializationItem>
@@ -1986,11 +1977,20 @@
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
+                            <Name>ComponentName</Name>
+                            <Value xsi:type="xsd:string">Должен остановиться</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
                             <Name>WaitBefore</Name>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>WaitAfter</Name>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>Annotation</Name>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -3242,7 +3242,7 @@
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>Y</Name>
-                    <Value xsi:type="xsd:double">87.691666666666691</Value>
+                    <Value xsi:type="xsd:double">112.10666666666668</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -5219,15 +5219,6 @@
                     <Properties>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
-                            <Name>ComponentName</Name>
-                            <Value xsi:type="xsd:string">Process</Value>
-                        </SerializationItem>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
-                            <Name>Annotation</Name>
-                        </SerializationItem>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
                             <Name>TextTag</Name>
                         </SerializationItem>
                         <SerializationItem>
@@ -5237,11 +5228,20 @@
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
+                            <Name>ComponentName</Name>
+                            <Value xsi:type="xsd:string">Process</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
                             <Name>WaitBefore</Name>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>WaitAfter</Name>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>Annotation</Name>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -6822,12 +6822,12 @@
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>X</Name>
-                    <Value xsi:type="xsd:double">120.50333333333336</Value>
+                    <Value xsi:type="xsd:double">183.72555555555559</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>Y</Name>
-                    <Value xsi:type="xsd:double">464.745</Value>
+                    <Value xsi:type="xsd:double">500.04414529914504</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -9538,7 +9538,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                             <Name>PointsList</Name>
                             <Value xsi:type="Point">
                                 <X>594.205</X>
-                                <Y>561.71333333333337</Y>
+                                <Y>597.01247863247841</Y>
                             </Value>
                         </SerializationItem>
                     </ListValue>
@@ -9776,23 +9776,23 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                             <Name>PointsList</Name>
                             <Value xsi:type="Point">
                                 <X>594.205</X>
-                                <Y>241</Y>
+                                <Y>257.85714285714283</Y>
                             </Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>PointsList</Name>
                             <Value xsi:type="Point">
-                                <X>107</X>
-                                <Y>241</Y>
+                                <X>170</X>
+                                <Y>257.85714285714283</Y>
                             </Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>PointsList</Name>
                             <Value xsi:type="Point">
-                                <X>107</X>
-                                <Y>794.71333333333337</Y>
+                                <X>170</X>
+                                <Y>832.63000000000011</Y>
                             </Value>
                         </SerializationItem>
                     </ListValue>
@@ -10640,7 +10640,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                             <Name>PointsList</Name>
                             <Value xsi:type="Point">
                                 <X>985.56513574660676</X>
-                                <Y>71</Y>
+                                <Y>95</Y>
                             </Value>
                         </SerializationItem>
                         <SerializationItem>
@@ -10648,7 +10648,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                             <Name>PointsList</Name>
                             <Value xsi:type="Point">
                                 <X>594.205</X>
-                                <Y>71</Y>
+                                <Y>95</Y>
                             </Value>
                         </SerializationItem>
                     </ListValue>
@@ -10944,15 +10944,15 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                             <Name>PointsList</Name>
                             <Value xsi:type="Point">
                                 <X>594.205</X>
-                                <Y>256</Y>
+                                <Y>267.85714285714283</Y>
                             </Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>PointsList</Name>
                             <Value xsi:type="Point">
-                                <X>242.83333333333337</X>
-                                <Y>256</Y>
+                                <X>306.0555555555556</X>
+                                <Y>267.85714285714283</Y>
                             </Value>
                         </SerializationItem>
                     </ListValue>
