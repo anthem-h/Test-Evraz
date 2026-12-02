@@ -4,7 +4,7 @@
 
 ## Схема процесса
 <p align="center">
-  <img src="scheme.png" alt="Схема">
+  <img src="" alt="Схема">
 </p>
 
 **Архитектура:**
