@@ -33,7 +33,7 @@
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>X</Name>
-                    <Value xsi:type="xsd:double">303.83333333333337</Value>
+                    <Value xsi:type="xsd:double">266.05555555555554</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -122,12 +122,12 @@
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>X</Name>
-                    <Value xsi:type="xsd:double">164.17333333333332</Value>
+                    <Value xsi:type="xsd:double">124.15500000000003</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>Y</Name>
-                    <Value xsi:type="xsd:double">324.19166666666672</Value>
+                    <Value xsi:type="xsd:double">738.43666666666672</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -624,6 +624,15 @@
                             <Properties>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
+                                    <Name>ComponentName</Name>
+                                    <Value xsi:type="xsd:string">Try-Catch</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>Annotation</Name>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
                                     <Name>Exc</Name>
                                     <Value xsi:type="xsd:string">Exception</Value>
                                 </SerializationItem>
@@ -671,20 +680,11 @@
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
-                                    <Name>ComponentName</Name>
-                                    <Value xsi:type="xsd:string">Try-Catch</Value>
-                                </SerializationItem>
-                                <SerializationItem>
-                                    <IsListValue>false</IsListValue>
                                     <Name>WaitBefore</Name>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>WaitAfter</Name>
-                                </SerializationItem>
-                                <SerializationItem>
-                                    <IsListValue>false</IsListValue>
-                                    <Name>Annotation</Name>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -826,6 +826,15 @@
                                     <Properties>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
+                                            <Name>ComponentName</Name>
+                                            <Value xsi:type="xsd:string">Try-Catch</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>Annotation</Name>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
                                             <Name>Exc</Name>
                                             <Value xsi:type="xsd:string">Exception</Value>
                                         </SerializationItem>
@@ -873,20 +882,11 @@
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
-                                            <Name>ComponentName</Name>
-                                            <Value xsi:type="xsd:string">Try-Catch</Value>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
                                             <Name>WaitBefore</Name>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>WaitAfter</Name>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>Annotation</Name>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -1324,6 +1324,15 @@
                                     <Properties>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
+                                            <Name>ComponentName</Name>
+                                            <Value xsi:type="xsd:string">Try-Catch</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>Annotation</Name>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
                                             <Name>Exc</Name>
                                             <Value xsi:type="xsd:string">Exception</Value>
                                         </SerializationItem>
@@ -1371,20 +1380,11 @@
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
-                                            <Name>ComponentName</Name>
-                                            <Value xsi:type="xsd:string">Try-Catch</Value>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
                                             <Name>WaitBefore</Name>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>WaitAfter</Name>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>Annotation</Name>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -1962,6 +1962,15 @@
                     <Properties>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
+                            <Name>ComponentName</Name>
+                            <Value xsi:type="xsd:string">Должен остановиться</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>Annotation</Name>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
                             <Name>Text</Name>
                             <Value xsi:type="xsd:string">ShouldStop</Value>
                         </SerializationItem>
@@ -1977,20 +1986,11 @@
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
-                            <Name>ComponentName</Name>
-                            <Value xsi:type="xsd:string">Должен остановиться</Value>
-                        </SerializationItem>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
                             <Name>WaitBefore</Name>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>WaitAfter</Name>
-                        </SerializationItem>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
-                            <Name>Annotation</Name>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -2682,6 +2682,15 @@
                                     <Properties>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
+                                            <Name>ComponentName</Name>
+                                            <Value xsi:type="xsd:string">Try-Catch</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>Annotation</Name>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
                                             <Name>Exc</Name>
                                             <Value xsi:type="xsd:string">Exception</Value>
                                         </SerializationItem>
@@ -2729,20 +2738,11 @@
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
-                                            <Name>ComponentName</Name>
-                                            <Value xsi:type="xsd:string">Try-Catch</Value>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
                                             <Name>WaitBefore</Name>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>WaitAfter</Name>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>Annotation</Name>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -4373,6 +4373,15 @@
                             <Properties>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
+                                    <Name>ComponentName</Name>
+                                    <Value xsi:type="xsd:string">Try-Catch</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>Annotation</Name>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
                                     <Name>Exc</Name>
                                     <Value xsi:type="xsd:string">Exception</Value>
                                 </SerializationItem>
@@ -4420,20 +4429,11 @@
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
-                                    <Name>ComponentName</Name>
-                                    <Value xsi:type="xsd:string">Try-Catch</Value>
-                                </SerializationItem>
-                                <SerializationItem>
-                                    <IsListValue>false</IsListValue>
                                     <Name>WaitBefore</Name>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>WaitAfter</Name>
-                                </SerializationItem>
-                                <SerializationItem>
-                                    <IsListValue>false</IsListValue>
-                                    <Name>Annotation</Name>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -4754,12 +4754,12 @@
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>X</Name>
-                    <Value xsi:type="xsd:double">-120.33333333333337</Value>
+                    <Value xsi:type="xsd:double">-131.44444444444446</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>Y</Name>
-                    <Value xsi:type="xsd:double">-25.968333333333362</Value>
+                    <Value xsi:type="xsd:double">-208.00388888888858</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -4936,12 +4936,12 @@
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>X</Name>
-                    <Value xsi:type="xsd:double">-373.83333333333303</Value>
+                    <Value xsi:type="xsd:double">-378.27777777777737</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>Y</Name>
-                    <Value xsi:type="xsd:double">-25.968333333333362</Value>
+                    <Value xsi:type="xsd:double">-208.00388888888858</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -6822,12 +6822,12 @@
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>X</Name>
-                    <Value xsi:type="xsd:double">324</Value>
+                    <Value xsi:type="xsd:double">120.50333333333336</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>Y</Name>
-                    <Value xsi:type="xsd:double">632</Value>
+                    <Value xsi:type="xsd:double">464.745</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -6906,6 +6906,15 @@
                     <Properties>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
+                            <Name>ComponentName</Name>
+                            <Value xsi:type="xsd:string">Try-Catch</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>Annotation</Name>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
                             <Name>Exc</Name>
                             <Value xsi:type="xsd:string">Exception</Value>
                         </SerializationItem>
@@ -6953,20 +6962,11 @@
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
-                            <Name>ComponentName</Name>
-                            <Value xsi:type="xsd:string">Try-Catch</Value>
-                        </SerializationItem>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
                             <Name>WaitBefore</Name>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>WaitAfter</Name>
-                        </SerializationItem>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
-                            <Name>Annotation</Name>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -7075,6 +7075,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>Annotation</Name>
+                                    <Value xsi:type="xsd:string">Блок Excel</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -7119,7 +7120,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ShowAnnotation</Name>
-                                    <Value xsi:type="xsd:boolean">false</Value>
+                                    <Value xsi:type="xsd:boolean">true</Value>
                                 </SerializationItem>
                             </Properties>
                             <IsBreakpoint>false</IsBreakpoint>
@@ -7129,6 +7130,15 @@
                                     <ClassName>LTools.Workflow.Elements.WFTryMultiCatch</ClassName>
                                     <AssemblyName>LTools.Workflow, Version=1.0.6.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
                                     <Properties>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>ComponentName</Name>
+                                            <Value xsi:type="xsd:string">Try-Catch</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>Annotation</Name>
+                                        </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>Exc</Name>
@@ -7188,20 +7198,11 @@
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
-                                            <Name>ComponentName</Name>
-                                            <Value xsi:type="xsd:string">Try-Catch</Value>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
                                             <Name>WaitBefore</Name>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>WaitAfter</Name>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>Annotation</Name>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -7427,6 +7428,15 @@
                                             <Properties>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
+                                                    <Name>ComponentName</Name>
+                                                    <Value xsi:type="xsd:string">Try-Catch</Value>
+                                                </SerializationItem>
+                                                <SerializationItem>
+                                                    <IsListValue>false</IsListValue>
+                                                    <Name>Annotation</Name>
+                                                </SerializationItem>
+                                                <SerializationItem>
+                                                    <IsListValue>false</IsListValue>
                                                     <Name>Exc</Name>
                                                     <Value xsi:type="xsd:string">Exception</Value>
                                                 </SerializationItem>
@@ -7474,20 +7484,11 @@
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
-                                                    <Name>ComponentName</Name>
-                                                    <Value xsi:type="xsd:string">Try-Catch</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
                                                     <Name>WaitBefore</Name>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
                                                     <Name>WaitAfter</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>Annotation</Name>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
@@ -7864,6 +7865,15 @@
                                             <Properties>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
+                                                    <Name>ComponentName</Name>
+                                                    <Value xsi:type="xsd:string">Try-Catch</Value>
+                                                </SerializationItem>
+                                                <SerializationItem>
+                                                    <IsListValue>false</IsListValue>
+                                                    <Name>Annotation</Name>
+                                                </SerializationItem>
+                                                <SerializationItem>
+                                                    <IsListValue>false</IsListValue>
                                                     <Name>Exc</Name>
                                                     <Value xsi:type="xsd:string">Exception</Value>
                                                 </SerializationItem>
@@ -7911,20 +7921,11 @@
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
-                                                    <Name>ComponentName</Name>
-                                                    <Value xsi:type="xsd:string">Try-Catch</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
                                                     <Name>WaitBefore</Name>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
                                                     <Name>WaitAfter</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>Annotation</Name>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
@@ -8303,7 +8304,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>IsCollapsed</Name>
-                                    <Value xsi:type="xsd:boolean">true</Value>
+                                    <Value xsi:type="xsd:boolean">false</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -8315,21 +8316,80 @@
                             <IsIgnore>false</IsIgnore>
                             <Components>
                                 <SerializationComponent>
-                                    <ClassName>LTools.Workflow.Elements.WFAssign</ClassName>
+                                    <ClassName>LTools.Workflow.Elements.WFSequenceLink</ClassName>
                                     <AssemblyName>LTools.Workflow, Version=1.0.6.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
                                     <Properties>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
-                                            <Name>Variable</Name>
-                                            <Value xsi:type="xsd:string">resultExcelFile</Value>
+                                            <Name>SeqPath</Name>
+                                            <Value xsi:type="xsd:string">".\\Framework\\03_Process\\StageExcel\\CreateExcel.ltw"</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
-                                            <Name>Data</Name>
-                                            <Value xsi:type="xsd:string">System.IO.Path.Combine(
-	Config["resultFilePath"].ToString().Trim(),
-    $"Результат_{DateTime.Now:yyyy.MM.dd_HH.mm.ss}.xlsx"
-)</Value>
+                                            <Name>Cache</Name>
+                                            <Value xsi:type="xsd:boolean">true</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>ApplyDefaultArguments</Name>
+                                            <Value xsi:type="xsd:boolean">false</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>RunSand</Name>
+                                            <Value xsi:type="xsd:boolean">false</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>CloseSand</Name>
+                                            <Value xsi:type="xsd:boolean">true</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>SandAsync</Name>
+                                            <Value xsi:type="xsd:boolean">false</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>SandStartTo</Name>
+                                            <Value xsi:type="xsd:string">60000</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>SandWaitTo</Name>
+                                            <Value xsi:type="xsd:string">0</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>Mapping</Name>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>true</IsListValue>
+                                            <Name>Arguments</Name>
+                                            <ListValue>
+                                                <SerializationItem>
+                                                    <IsListValue>false</IsListValue>
+                                                    <Name>Arguments</Name>
+                                                    <Value xsi:type="ScriptVariable">
+                                                        <Name>dt_Summary</Name>
+                                                        <Group />
+                                                        <DefaultValue xsi:type="xsd:string">dTable_Summary</DefaultValue>
+                                                        <DataTypeString>System.Data.DataTable</DataTypeString>
+                                                        <Direction>IN</Direction>
+                                                    </Value>
+                                                </SerializationItem>
+                                                <SerializationItem>
+                                                    <IsListValue>false</IsListValue>
+                                                    <Name>Arguments</Name>
+                                                    <Value xsi:type="ScriptVariable">
+                                                        <Name>Config</Name>
+                                                        <Group />
+                                                        <DefaultValue xsi:type="xsd:string">Config</DefaultValue>
+                                                        <DataTypeString>System.Collections.Generic.Dictionary&lt;System.String, System.Object&gt;</DataTypeString>
+                                                        <Direction>IN</Direction>
+                                                    </Value>
+                                                </SerializationItem>
+                                            </ListValue>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -8339,7 +8399,7 @@
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentName</Name>
-                                            <Value xsi:type="xsd:string">Присвоение</Value>
+                                            <Value xsi:type="xsd:string">Ссылка на процесс</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -8356,7 +8416,7 @@
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q77="http://microsoft.com/wsdl/types/" xsi:type="q77:guid">ccf0684e-6197-4e5f-a492-bb4649e4e914</Value>
+                                            <Value xmlns:q77="http://microsoft.com/wsdl/types/" xsi:type="q77:guid">4eff5114-5b05-4e05-87e6-7e95ec74dc1e</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -8401,551 +8461,20 @@
                                     </Properties>
                                     <IsBreakpoint>false</IsBreakpoint>
                                     <IsIgnore>false</IsIgnore>
-                                </SerializationComponent>
-                                <SerializationComponent xsi:type="SerializationContainer">
-                                    <ClassName>LTools.Workflow.Elements.WFContainerSequence</ClassName>
-                                    <AssemblyName>LTools.Workflow, Version=1.0.6.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
-                                    <Properties>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>ComponentName</Name>
-                                            <Value xsi:type="xsd:string">Result</Value>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>Annotation</Name>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>TextTag</Name>
-                                            <Value xsi:type="xsd:string">Then</Value>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>true</IsListValue>
-                                            <Name>Variables</Name>
-                                            <ListValue />
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>WaitBefore</Name>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>WaitAfter</Name>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>ComponentID</Name>
-                                            <Value xmlns:q78="http://microsoft.com/wsdl/types/" xsi:type="q78:guid">4b9443cb-1daf-4cd8-8630-b96f1fdc56ff</Value>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>ContinueOnException</Name>
-                                            <Value xsi:type="xsd:boolean">false</Value>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>PreventLogging</Name>
-                                            <Value xsi:type="xsd:boolean">false</Value>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>SSSuccess</Name>
-                                            <Value xsi:type="xsd:boolean">false</Value>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>SSFail</Name>
-                                            <Value xsi:type="xsd:boolean">false</Value>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>true</IsListValue>
-                                            <Name>NoCodeProperties</Name>
-                                            <ListValue />
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>NoCodeUsed</Name>
-                                            <Value xsi:type="xsd:boolean">false</Value>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>IsCollapsed</Name>
-                                            <Value xsi:type="xsd:boolean">false</Value>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>ShowAnnotation</Name>
-                                            <Value xsi:type="xsd:boolean">false</Value>
-                                        </SerializationItem>
-                                    </Properties>
-                                    <IsBreakpoint>false</IsBreakpoint>
-                                    <IsIgnore>false</IsIgnore>
-                                    <Components>
-                                        <SerializationComponent xsi:type="SerializationContainer">
-                                            <ClassName>LTools.Office.Elements.Excel.WFAttachExcel</ClassName>
-                                            <AssemblyName>LTools.Office, Version=1.0.2.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
-                                            <Properties>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>FileName</Name>
-                                                    <Value xsi:type="xsd:string">resultExcelFile</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>InteropType</Name>
-                                                    <Value xsi:type="xsd:int">1</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>Check</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>R1C1</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>Pass</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>Passss</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>WritePassword</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>WritePasswordEncrypted</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>Bytes</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>CsvColumnDel</Name>
-                                                    <Value xsi:type="xsd:string">";"</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>IsVisibleObj</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>IsAttach</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>AddIns</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>ReadOnly</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>SaveChanges</Name>
-                                                    <Value xsi:type="xsd:boolean">true</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>IsCloseExcel</Name>
-                                                    <Value xsi:type="xsd:boolean">true</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>TextTag</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>true</IsListValue>
-                                                    <Name>Variables</Name>
-                                                    <ListValue />
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>ComponentName</Name>
-                                                    <Value xsi:type="xsd:string">Приложение Excel</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>WaitBefore</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>WaitAfter</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>Annotation</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>ComponentID</Name>
-                                                    <Value xmlns:q79="http://microsoft.com/wsdl/types/" xsi:type="q79:guid">528e9067-1ec3-44f0-8ead-a12ce13ad11e</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>ContinueOnException</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>PreventLogging</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>SSSuccess</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>SSFail</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>true</IsListValue>
-                                                    <Name>NoCodeProperties</Name>
-                                                    <ListValue />
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>NoCodeUsed</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>IsCollapsed</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>ShowAnnotation</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                            </Properties>
-                                            <IsBreakpoint>false</IsBreakpoint>
-                                            <IsIgnore>false</IsIgnore>
-                                            <Components>
-                                                <SerializationComponent>
-                                                    <ClassName>LTools.Office.Elements.Excel.WFAppendRange</ClassName>
-                                                    <AssemblyName>LTools.Office, Version=1.0.2.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
-                                                    <Properties>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>Range</Name>
-                                                            <Value xsi:type="xsd:string">"A1:A3"</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>VariableDT</Name>
-                                                            <Value xsi:type="xsd:string">dTable_Summary</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>AddHeaders</Name>
-                                                            <Value xsi:type="xsd:boolean">true</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>Overwrite</Name>
-                                                            <Value xsi:type="xsd:boolean">false</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>Exp</Name>
-                                                            <Value xsi:type="xsd:boolean">true</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>Variable</Name>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>VariableInfo</Name>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>Strong</Name>
-                                                            <Value xsi:type="xsd:boolean">false</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>EntireRow</Name>
-                                                            <Value xsi:type="xsd:boolean">false</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>Sheet</Name>
-                                                            <Value xsi:type="xsd:string">"Группировка"</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>SheetIdx</Name>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>AsText</Name>
-                                                            <Value xsi:type="xsd:boolean">false</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>AsTextCSV</Name>
-                                                            <Value xsi:type="xsd:boolean">false</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>CreateSheet</Name>
-                                                            <Value xsi:type="xsd:boolean">true</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>NumF</Name>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>Dir</Name>
-                                                            <Value xsi:type="xsd:int">0</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>TextTag</Name>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>ComponentName</Name>
-                                                            <Value xsi:type="xsd:string">Запись диапазона</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>WaitBefore</Name>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>WaitAfter</Name>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>Annotation</Name>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>ComponentID</Name>
-                                                            <Value xmlns:q80="http://microsoft.com/wsdl/types/" xsi:type="q80:guid">02213876-f107-43fb-aab2-a45eb3d00615</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>ContinueOnException</Name>
-                                                            <Value xsi:type="xsd:boolean">false</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>PreventLogging</Name>
-                                                            <Value xsi:type="xsd:boolean">false</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>SSSuccess</Name>
-                                                            <Value xsi:type="xsd:boolean">false</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>SSFail</Name>
-                                                            <Value xsi:type="xsd:boolean">false</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>true</IsListValue>
-                                                            <Name>NoCodeProperties</Name>
-                                                            <ListValue />
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>NoCodeUsed</Name>
-                                                            <Value xsi:type="xsd:boolean">false</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>IsCollapsed</Name>
-                                                            <Value xsi:type="xsd:boolean">false</Value>
-                                                        </SerializationItem>
-                                                        <SerializationItem>
-                                                            <IsListValue>false</IsListValue>
-                                                            <Name>ShowAnnotation</Name>
-                                                            <Value xsi:type="xsd:boolean">false</Value>
-                                                        </SerializationItem>
-                                                    </Properties>
-                                                    <IsBreakpoint>false</IsBreakpoint>
-                                                    <IsIgnore>false</IsIgnore>
-                                                </SerializationComponent>
-                                            </Components>
-                                        </SerializationComponent>
-                                        <SerializationComponent>
-                                            <ClassName>LTools.Workflow.Elements.Script.WFCSScript</ClassName>
-                                            <AssemblyName>LTools.Workflow, Version=1.0.6.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
-                                            <Properties>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>Message</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>Script</Name>
-                                                    <Value xsi:type="xsd:string">string filePath = resultExcelFile;
-
-var workbook = new ClosedXML.Excel.XLWorkbook(filePath);
-var worksheet = workbook.Worksheet(1);
-var rangeUsed = worksheet.RangeUsed();
-
-if (rangeUsed != null)
-{
-    int lastRow = rangeUsed.LastRow().RowNumber();
-    int lastCol = rangeUsed.LastColumn().ColumnNumber();
-
-    // 1. Форматирование столбцов по заголовкам
-    for (int col = 1; col &lt;= lastCol; col++)
-    {
-        var headerCell = worksheet.Cell(1, col);
-        string headerValue = headerCell.GetString().Trim();
-
-        // Заголовок — текстовый формат (@)
-        headerCell.Style.NumberFormat.Format = "@";
-
-        if (lastRow &gt;= 2)
-        {
-            var dataRange = worksheet.Range(2, col, lastRow, col);
-
-            if (headerValue.Equals("вес", System.StringComparison.OrdinalIgnoreCase))
-            {
-                dataRange.Style.NumberFormat.Format = "0.00";
-            }
-            else
-            {
-                dataRange.Style.NumberFormat.Format = "@";
-            }
-        }
-    }
-
-    // 2. Оформление всей таблицы (диапазон от A1 до lastRow/lastCol)
-    var tableRange = worksheet.Range(1, 1, lastRow, lastCol);
-
-    // Границы (тонкая сплошная линия)
-    tableRange.Style.Border.InsideBorder = ClosedXML.Excel.XLBorderStyleValues.Thin;
-    tableRange.Style.Border.OutsideBorder = ClosedXML.Excel.XLBorderStyleValues.Thin;
-
-    // Выравнивание по правому краю
-    tableRange.Style.Alignment.Horizontal = ClosedXML.Excel.XLAlignmentHorizontalValues.Right;
-
-    // 3. Серый фон заголовков RGB(217, 217, 217)
-    var headerRange = worksheet.Range(1, 1, 1, lastCol);
-    headerRange.Style.Fill.BackgroundColor = ClosedXML.Excel.XLColor.FromArgb(217, 217, 217);
-
-    // 4. Столбец A со 2-й строки — жирный шрифт
-    if (lastRow &gt; 1)
-    {
-        worksheet.Range(2, 1, lastRow, 1).Style.Font.Bold = true;
-    }
-
-    // 5. Автоподбор ширины столбцов
-    worksheet.Columns(1, lastCol).AdjustToContents();
-}
-
-workbook.Save();
-workbook.Dispose();</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>Result</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>UpdateVars</Name>
-                                                    <Value xsi:type="xsd:boolean">true</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>TextTag</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>ComponentName</Name>
-                                                    <Value xsi:type="xsd:string">C# Script</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>WaitBefore</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>WaitAfter</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>Annotation</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>ComponentID</Name>
-                                                    <Value xmlns:q81="http://microsoft.com/wsdl/types/" xsi:type="q81:guid">1652086c-dd36-4f7e-af62-7e2caafc596d</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>ContinueOnException</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>PreventLogging</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>SSSuccess</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>SSFail</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>true</IsListValue>
-                                                    <Name>NoCodeProperties</Name>
-                                                    <ListValue />
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>NoCodeUsed</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>IsCollapsed</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>ShowAnnotation</Name>
-                                                    <Value xsi:type="xsd:boolean">false</Value>
-                                                </SerializationItem>
-                                            </Properties>
-                                            <IsBreakpoint>false</IsBreakpoint>
-                                            <IsIgnore>false</IsIgnore>
-                                        </SerializationComponent>
-                                    </Components>
                                 </SerializationComponent>
                                 <SerializationComponent xsi:type="SerializationContainer">
                                     <ClassName>LTools.Workflow.Elements.WFTryMultiCatch</ClassName>
                                     <AssemblyName>LTools.Workflow, Version=1.0.6.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
                                     <Properties>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>ComponentName</Name>
+                                            <Value xsi:type="xsd:string">Try-Catch</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>Annotation</Name>
+                                        </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>Exc</Name>
@@ -8995,11 +8524,6 @@ workbook.Dispose();</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
-                                            <Name>ComponentName</Name>
-                                            <Value xsi:type="xsd:string">Try-Catch</Value>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
                                             <Name>WaitBefore</Name>
                                         </SerializationItem>
                                         <SerializationItem>
@@ -9008,12 +8532,8 @@ workbook.Dispose();</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
-                                            <Name>Annotation</Name>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q82="http://microsoft.com/wsdl/types/" xsi:type="q82:guid">6dfc5211-4acb-46b5-993a-708af41b7434</Value>
+                                            <Value xmlns:q78="http://microsoft.com/wsdl/types/" xsi:type="q78:guid">6dfc5211-4acb-46b5-993a-708af41b7434</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -9048,7 +8568,7 @@ workbook.Dispose();</Value>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>IsCollapsed</Name>
-                                            <Value xsi:type="xsd:boolean">false</Value>
+                                            <Value xsi:type="xsd:boolean">true</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -9172,7 +8692,7 @@ workbook.Dispose();</Value>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
                                                     <Name>ComponentID</Name>
-                                                    <Value xmlns:q83="http://microsoft.com/wsdl/types/" xsi:type="q83:guid">0861403e-2cfe-49ce-8fce-10eff59ebce9</Value>
+                                                    <Value xmlns:q79="http://microsoft.com/wsdl/types/" xsi:type="q79:guid">0861403e-2cfe-49ce-8fce-10eff59ebce9</Value>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
@@ -9257,7 +8777,7 @@ workbook.Dispose();</Value>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
                                                     <Name>ComponentID</Name>
-                                                    <Value xmlns:q84="http://microsoft.com/wsdl/types/" xsi:type="q84:guid">95ff042a-661e-44e7-8be4-d580c5f37348</Value>
+                                                    <Value xmlns:q80="http://microsoft.com/wsdl/types/" xsi:type="q80:guid">95ff042a-661e-44e7-8be4-d580c5f37348</Value>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
@@ -9352,7 +8872,7 @@ workbook.Dispose();</Value>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q85="http://microsoft.com/wsdl/types/" xsi:type="q85:guid">355983a4-2182-4b70-9bba-14bf0ff4b163</Value>
+                                            <Value xmlns:q81="http://microsoft.com/wsdl/types/" xsi:type="q81:guid">355983a4-2182-4b70-9bba-14bf0ff4b163</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -9439,7 +8959,7 @@ workbook.Dispose();</Value>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q86="http://microsoft.com/wsdl/types/" xsi:type="q86:guid">e7ff995f-f85a-42ce-bfa1-0fe62b98e464</Value>
+                                    <Value xmlns:q82="http://microsoft.com/wsdl/types/" xsi:type="q82:guid">e7ff995f-f85a-42ce-bfa1-0fe62b98e464</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -9491,6 +9011,15 @@ workbook.Dispose();</Value>
                             <Properties>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
+                                    <Name>ComponentName</Name>
+                                    <Value xsi:type="xsd:string">Try-Catch</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>Annotation</Name>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
                                     <Name>Exc</Name>
                                     <Value xsi:type="xsd:string">Exception</Value>
                                 </SerializationItem>
@@ -9538,11 +9067,6 @@ workbook.Dispose();</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
-                                    <Name>ComponentName</Name>
-                                    <Value xsi:type="xsd:string">Try-Catch</Value>
-                                </SerializationItem>
-                                <SerializationItem>
-                                    <IsListValue>false</IsListValue>
                                     <Name>WaitBefore</Name>
                                 </SerializationItem>
                                 <SerializationItem>
@@ -9551,12 +9075,8 @@ workbook.Dispose();</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
-                                    <Name>Annotation</Name>
-                                </SerializationItem>
-                                <SerializationItem>
-                                    <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q87="http://microsoft.com/wsdl/types/" xsi:type="q87:guid">5899563d-0e88-4443-9014-b4588d3edb0c</Value>
+                                    <Value xmlns:q83="http://microsoft.com/wsdl/types/" xsi:type="q83:guid">5899563d-0e88-4443-9014-b4588d3edb0c</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -9716,7 +9236,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q88="http://microsoft.com/wsdl/types/" xsi:type="q88:guid">9999cb67-b1ae-40a0-b796-a1e99ad15a60</Value>
+                                            <Value xmlns:q84="http://microsoft.com/wsdl/types/" xsi:type="q84:guid">9999cb67-b1ae-40a0-b796-a1e99ad15a60</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -9801,7 +9321,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q89="http://microsoft.com/wsdl/types/" xsi:type="q89:guid">83ec0901-d456-4ca4-b670-e23d53fb6080</Value>
+                                            <Value xmlns:q85="http://microsoft.com/wsdl/types/" xsi:type="q85:guid">83ec0901-d456-4ca4-b670-e23d53fb6080</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -9888,12 +9408,12 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q90="http://microsoft.com/wsdl/types/" xsi:type="q90:guid">6cbd92c9-7c1a-4811-982c-51f241f22563</Value>
+                    <Value xmlns:q86="http://microsoft.com/wsdl/types/" xsi:type="q86:guid">6cbd92c9-7c1a-4811-982c-51f241f22563</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q91="http://microsoft.com/wsdl/types/" xsi:type="q91:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
+                    <Value xmlns:q87="http://microsoft.com/wsdl/types/" xsi:type="q87:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -9949,7 +9469,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q92="http://microsoft.com/wsdl/types/" xsi:type="q92:guid">32f7cf30-6f7f-4076-a224-dcb90e2993f7</Value>
+                    <Value xmlns:q88="http://microsoft.com/wsdl/types/" xsi:type="q88:guid">32f7cf30-6f7f-4076-a224-dcb90e2993f7</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -10018,7 +9538,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                             <Name>PointsList</Name>
                             <Value xsi:type="Point">
                                 <X>594.205</X>
-                                <Y>728.96833333333336</Y>
+                                <Y>561.71333333333337</Y>
                             </Value>
                         </SerializationItem>
                     </ListValue>
@@ -10041,12 +9561,12 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q93="http://microsoft.com/wsdl/types/" xsi:type="q93:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
+                    <Value xmlns:q89="http://microsoft.com/wsdl/types/" xsi:type="q89:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q94="http://microsoft.com/wsdl/types/" xsi:type="q94:guid">132ceed7-81dd-47eb-ba4d-5358100258fc</Value>
+                    <Value xmlns:q90="http://microsoft.com/wsdl/types/" xsi:type="q90:guid">132ceed7-81dd-47eb-ba4d-5358100258fc</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -10102,7 +9622,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q95="http://microsoft.com/wsdl/types/" xsi:type="q95:guid">0e848d0e-4c49-48ab-a839-3478012c6274</Value>
+                    <Value xmlns:q91="http://microsoft.com/wsdl/types/" xsi:type="q91:guid">0e848d0e-4c49-48ab-a839-3478012c6274</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -10186,7 +9706,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>ComponentID</Name>
-                            <Value xmlns:q96="http://microsoft.com/wsdl/types/" xsi:type="q96:guid">f67c598e-3bad-49ec-bf33-6626907aaacd</Value>
+                            <Value xmlns:q92="http://microsoft.com/wsdl/types/" xsi:type="q92:guid">f67c598e-3bad-49ec-bf33-6626907aaacd</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -10241,7 +9761,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>Result</Name>
-                    <Value xsi:type="xsd:string">SystemException != null</Value>
+                    <Value xsi:type="xsd:string">(SystemException != null) &amp;&amp; !flagConsecutive</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -10256,15 +9776,23 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                             <Name>PointsList</Name>
                             <Value xsi:type="Point">
                                 <X>594.205</X>
-                                <Y>307</Y>
+                                <Y>241</Y>
                             </Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>PointsList</Name>
                             <Value xsi:type="Point">
-                                <X>282.85166666666663</X>
-                                <Y>307</Y>
+                                <X>107</X>
+                                <Y>241</Y>
+                            </Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>PointsList</Name>
+                            <Value xsi:type="Point">
+                                <X>107</X>
+                                <Y>794.71333333333337</Y>
                             </Value>
                         </SerializationItem>
                     </ListValue>
@@ -10282,17 +9810,17 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndItemPointIndex</Name>
-                    <Value xsi:type="xsd:int">0</Value>
+                    <Value xsi:type="xsd:int">3</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q97="http://microsoft.com/wsdl/types/" xsi:type="q97:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
+                    <Value xmlns:q93="http://microsoft.com/wsdl/types/" xsi:type="q93:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q98="http://microsoft.com/wsdl/types/" xsi:type="q98:guid">bc3f3f99-3536-4a79-acc7-478f139c5d4e</Value>
+                    <Value xmlns:q94="http://microsoft.com/wsdl/types/" xsi:type="q94:guid">bc3f3f99-3536-4a79-acc7-478f139c5d4e</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -10331,7 +9859,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentName</Name>
-                    <Value xsi:type="xsd:string">SystemException != null</Value>
+                    <Value xsi:type="xsd:string">Ошибка при инициализации</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -10348,7 +9876,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q99="http://microsoft.com/wsdl/types/" xsi:type="q99:guid">268cc9bc-ff7a-4102-ae1b-bbaf614f2023</Value>
+                    <Value xmlns:q95="http://microsoft.com/wsdl/types/" xsi:type="q95:guid">268cc9bc-ff7a-4102-ae1b-bbaf614f2023</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -10432,7 +9960,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>ComponentID</Name>
-                            <Value xmlns:q100="http://microsoft.com/wsdl/types/" xsi:type="q100:guid">ff652c71-3598-4371-825a-9604058d54e4</Value>
+                            <Value xmlns:q96="http://microsoft.com/wsdl/types/" xsi:type="q96:guid">ff652c71-3598-4371-825a-9604058d54e4</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -10516,12 +10044,12 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q101="http://microsoft.com/wsdl/types/" xsi:type="q101:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
+                    <Value xmlns:q97="http://microsoft.com/wsdl/types/" xsi:type="q97:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q102="http://microsoft.com/wsdl/types/" xsi:type="q102:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
+                    <Value xmlns:q98="http://microsoft.com/wsdl/types/" xsi:type="q98:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -10577,7 +10105,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q103="http://microsoft.com/wsdl/types/" xsi:type="q103:guid">b9b53c0b-1586-4504-a06f-215dba0a42b5</Value>
+                    <Value xmlns:q99="http://microsoft.com/wsdl/types/" xsi:type="q99:guid">b9b53c0b-1586-4504-a06f-215dba0a42b5</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -10660,12 +10188,12 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q104="http://microsoft.com/wsdl/types/" xsi:type="q104:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
+                    <Value xmlns:q100="http://microsoft.com/wsdl/types/" xsi:type="q100:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q105="http://microsoft.com/wsdl/types/" xsi:type="q105:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
+                    <Value xmlns:q101="http://microsoft.com/wsdl/types/" xsi:type="q101:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -10721,7 +10249,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q106="http://microsoft.com/wsdl/types/" xsi:type="q106:guid">eab27d53-3d6b-400d-8ac7-a90952fb5e50</Value>
+                    <Value xmlns:q102="http://microsoft.com/wsdl/types/" xsi:type="q102:guid">eab27d53-3d6b-400d-8ac7-a90952fb5e50</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -10821,12 +10349,12 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q107="http://microsoft.com/wsdl/types/" xsi:type="q107:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
+                    <Value xmlns:q103="http://microsoft.com/wsdl/types/" xsi:type="q103:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q108="http://microsoft.com/wsdl/types/" xsi:type="q108:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
+                    <Value xmlns:q104="http://microsoft.com/wsdl/types/" xsi:type="q104:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -10882,7 +10410,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q109="http://microsoft.com/wsdl/types/" xsi:type="q109:guid">8cfcac77-c090-4084-8740-9683771760ca</Value>
+                    <Value xmlns:q105="http://microsoft.com/wsdl/types/" xsi:type="q105:guid">8cfcac77-c090-4084-8740-9683771760ca</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -10982,12 +10510,12 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q110="http://microsoft.com/wsdl/types/" xsi:type="q110:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
+                    <Value xmlns:q106="http://microsoft.com/wsdl/types/" xsi:type="q106:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q111="http://microsoft.com/wsdl/types/" xsi:type="q111:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
+                    <Value xmlns:q107="http://microsoft.com/wsdl/types/" xsi:type="q107:guid">7e1161b6-f671-4c68-89f9-32203e104f99</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -11043,7 +10571,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q112="http://microsoft.com/wsdl/types/" xsi:type="q112:guid">a8c3cf81-e006-46e3-8fd8-3d47b93046c8</Value>
+                    <Value xmlns:q108="http://microsoft.com/wsdl/types/" xsi:type="q108:guid">a8c3cf81-e006-46e3-8fd8-3d47b93046c8</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -11143,12 +10671,12 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q113="http://microsoft.com/wsdl/types/" xsi:type="q113:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
+                    <Value xmlns:q109="http://microsoft.com/wsdl/types/" xsi:type="q109:guid">56848ec2-3399-4dea-9a28-91da5e45d853</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q114="http://microsoft.com/wsdl/types/" xsi:type="q114:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
+                    <Value xmlns:q110="http://microsoft.com/wsdl/types/" xsi:type="q110:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -11204,7 +10732,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q115="http://microsoft.com/wsdl/types/" xsi:type="q115:guid">1c2f7a25-0663-490c-95dd-268bb285fd24</Value>
+                    <Value xmlns:q111="http://microsoft.com/wsdl/types/" xsi:type="q111:guid">1c2f7a25-0663-490c-95dd-268bb285fd24</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -11266,16 +10794,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>true</IsListValue>
                     <Name>PointsList</Name>
-                    <ListValue>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
-                            <Name>PointsList</Name>
-                            <Value xsi:type="Point">
-                                <X>282.85166666666663</X>
-                                <Y>728.96833333333336</Y>
-                            </Value>
-                        </SerializationItem>
-                    </ListValue>
+                    <ListValue />
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -11285,22 +10804,22 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>BeginItemPointIndex</Name>
-                    <Value xsi:type="xsd:int">3</Value>
-                </SerializationItem>
-                <SerializationItem>
-                    <IsListValue>false</IsListValue>
-                    <Name>EndItemPointIndex</Name>
                     <Value xsi:type="xsd:int">2</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
+                    <Name>EndItemPointIndex</Name>
+                    <Value xsi:type="xsd:int">0</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q116="http://microsoft.com/wsdl/types/" xsi:type="q116:guid">132ceed7-81dd-47eb-ba4d-5358100258fc</Value>
+                    <Value xmlns:q112="http://microsoft.com/wsdl/types/" xsi:type="q112:guid">132ceed7-81dd-47eb-ba4d-5358100258fc</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q117="http://microsoft.com/wsdl/types/" xsi:type="q117:guid">bc3f3f99-3536-4a79-acc7-478f139c5d4e</Value>
+                    <Value xmlns:q113="http://microsoft.com/wsdl/types/" xsi:type="q113:guid">bc3f3f99-3536-4a79-acc7-478f139c5d4e</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -11356,7 +10875,168 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q118="http://microsoft.com/wsdl/types/" xsi:type="q118:guid">d1798e44-3aab-4bce-abce-13ef7542fe2a</Value>
+                    <Value xmlns:q114="http://microsoft.com/wsdl/types/" xsi:type="q114:guid">d1798e44-3aab-4bce-abce-13ef7542fe2a</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>ContinueOnException</Name>
+                    <Value xsi:type="xsd:boolean">false</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>PreventLogging</Name>
+                    <Value xsi:type="xsd:boolean">false</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>SSSuccess</Name>
+                    <Value xsi:type="xsd:boolean">false</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>SSFail</Name>
+                    <Value xsi:type="xsd:boolean">false</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>true</IsListValue>
+                    <Name>NoCodeProperties</Name>
+                    <ListValue />
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>NoCodeUsed</Name>
+                    <Value xsi:type="xsd:boolean">false</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>IsCollapsed</Name>
+                    <Value xsi:type="xsd:boolean">false</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>ShowAnnotation</Name>
+                    <Value xsi:type="xsd:boolean">false</Value>
+                </SerializationItem>
+            </Properties>
+            <IsBreakpoint>false</IsBreakpoint>
+            <IsIgnore>false</IsIgnore>
+            <Components />
+        </SerializationComponent>
+        <SerializationComponent xsi:type="SerializationContainer">
+            <ClassName>LTools.Workflow.Elements.Workflow.WFWorkflowPath</ClassName>
+            <AssemblyName>LTools.Workflow, Version=1.0.6.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+            <Properties>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>Result</Name>
+                    <Value xsi:type="xsd:string">(SystemException != null) &amp;&amp; flagConsecutive</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>TextTag</Name>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>true</IsListValue>
+                    <Name>PointsList</Name>
+                    <ListValue>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>PointsList</Name>
+                            <Value xsi:type="Point">
+                                <X>594.205</X>
+                                <Y>256</Y>
+                            </Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>PointsList</Name>
+                            <Value xsi:type="Point">
+                                <X>242.83333333333337</X>
+                                <Y>256</Y>
+                            </Value>
+                        </SerializationItem>
+                    </ListValue>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>Index</Name>
+                    <Value xsi:type="xsd:int">2</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>BeginItemPointIndex</Name>
+                    <Value xsi:type="xsd:int">2</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>EndItemPointIndex</Name>
+                    <Value xsi:type="xsd:int">0</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>StartElementID</Name>
+                    <Value xmlns:q115="http://microsoft.com/wsdl/types/" xsi:type="q115:guid">6d773b18-d5a4-4864-b374-69f2684bc7d6</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>EndElementID</Name>
+                    <Value xmlns:q116="http://microsoft.com/wsdl/types/" xsi:type="q116:guid">132ceed7-81dd-47eb-ba4d-5358100258fc</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>PathType</Name>
+                    <Value xsi:type="xsd:int">0</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>ExceptionType</Name>
+                    <Value xsi:type="xsd:int">-1</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>X</Name>
+                    <Value xsi:type="xsd:double">-1</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>Y</Name>
+                    <Value xsi:type="xsd:double">-1</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>ExceptionHandlerId</Name>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>IsSingleElemented</Name>
+                    <Value xsi:type="xsd:boolean">false</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>true</IsListValue>
+                    <Name>Variables</Name>
+                    <ListValue />
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>ComponentName</Name>
+                    <Value xsi:type="xsd:string">Ошибка в транзакциях</Value>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>WaitBefore</Name>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>WaitAfter</Name>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>Annotation</Name>
+                </SerializationItem>
+                <SerializationItem>
+                    <IsListValue>false</IsListValue>
+                    <Name>ComponentID</Name>
+                    <Value xmlns:q117="http://microsoft.com/wsdl/types/" xsi:type="q117:guid">d38e1c83-cef0-4482-8c8a-f3949c8e3cb6</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -11528,6 +11208,13 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
             <Group>Init</Group>
             <Comment>Список процессов</Comment>
             <DataTypeString>List&lt;String&gt;</DataTypeString>
+            <Direction>IN_OUT</Direction>
+        </ScriptVariable>
+        <ScriptVariable>
+            <Name>flagConsecutive</Name>
+            <Group>Init</Group>
+            <Comment>Флаг последовательных системных исключений</Comment>
+            <DataTypeString>Boolean</DataTypeString>
             <Direction>IN_OUT</Direction>
         </ScriptVariable>
     </GlobalVariables>
