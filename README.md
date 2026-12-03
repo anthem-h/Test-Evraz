@@ -29,10 +29,10 @@ https://github.com/anthem-h/Test-Evraz.git
 
 ## Пример результата Web-блока
 <p align="center">
-  <img src="result_web.png" alt="Результат Web загрузки">
+  <img src="Примеры/result_web.png" alt="Результат обработки">
 </p>
 
 ## Пример результата Excel-блока
 <p align="center">
-  <img src="result_excel.png" alt="Итоговый excel-файл">
+  <img src="Примеры/result_excel.png" alt="Итоговый .xlsx файл">
 </p>
