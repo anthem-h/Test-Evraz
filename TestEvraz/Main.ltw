@@ -339,6 +339,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>Annotation</Name>
+                                    <Value xsi:type="xsd:string">Удаление папки загрузок</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -383,7 +384,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ShowAnnotation</Name>
-                                    <Value xsi:type="xsd:boolean">false</Value>
+                                    <Value xsi:type="xsd:boolean">true</Value>
                                 </SerializationItem>
                             </Properties>
                             <IsBreakpoint>false</IsBreakpoint>
@@ -579,6 +580,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>Annotation</Name>
+                                    <Value xsi:type="xsd:string">Закрытие приложений</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -623,7 +625,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ShowAnnotation</Name>
-                                    <Value xsi:type="xsd:boolean">false</Value>
+                                    <Value xsi:type="xsd:boolean">true</Value>
                                 </SerializationItem>
                             </Properties>
                             <IsBreakpoint>false</IsBreakpoint>
@@ -641,6 +643,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>Annotation</Name>
+                                    <Value xsi:type="xsd:string">Логирование ошибок и принудительное завершение</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -740,7 +743,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ShowAnnotation</Name>
-                                    <Value xsi:type="xsd:boolean">false</Value>
+                                    <Value xsi:type="xsd:boolean">true</Value>
                                 </SerializationItem>
                             </Properties>
                             <IsBreakpoint>false</IsBreakpoint>
@@ -1341,6 +1344,7 @@
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>Annotation</Name>
+                                            <Value xsi:type="xsd:string">Логирование ошибок</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -1440,7 +1444,7 @@
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ShowAnnotation</Name>
-                                            <Value xsi:type="xsd:boolean">false</Value>
+                                            <Value xsi:type="xsd:boolean">true</Value>
                                         </SerializationItem>
                                     </Properties>
                                     <IsBreakpoint>false</IsBreakpoint>
@@ -1733,6 +1737,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>Annotation</Name>
+                                    <Value xsi:type="xsd:string" />
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -1777,7 +1782,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ShowAnnotation</Name>
-                                    <Value xsi:type="xsd:boolean">false</Value>
+                                    <Value xsi:type="xsd:boolean">true</Value>
                                 </SerializationItem>
                             </Properties>
                             <IsBreakpoint>false</IsBreakpoint>
@@ -3430,16 +3435,6 @@
                             <AssemblyName>LTools.Workflow, Version=1.0.6.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
                             <Properties>
                                 <SerializationItem>
-                                    <IsListValue>false</IsListValue>
-                                    <Name>ComponentName</Name>
-                                    <Value xsi:type="xsd:string">Множественное присвоение</Value>
-                                </SerializationItem>
-                                <SerializationItem>
-                                    <IsListValue>false</IsListValue>
-                                    <Name>Annotation</Name>
-                                    <Value xsi:type="xsd:string">Путь до конфигурационного файла, наименования страниц в этом файле</Value>
-                                </SerializationItem>
-                                <SerializationItem>
                                     <IsListValue>true</IsListValue>
                                     <Name>Items</Name>
                                     <ListValue>
@@ -3472,11 +3467,21 @@
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
+                                    <Name>ComponentName</Name>
+                                    <Value xsi:type="xsd:string">Множественное присвоение</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
                                     <Name>WaitBefore</Name>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>WaitAfter</Name>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>Annotation</Name>
+                                    <Value xsi:type="xsd:string">Путь до конфигурационного файла, наименования страниц в этом файле</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -8273,6 +8278,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>Annotation</Name>
+                                    <Value xsi:type="xsd:string">Пустая ли таблица результата</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -8317,7 +8323,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ShowAnnotation</Name>
-                                    <Value xsi:type="xsd:boolean">false</Value>
+                                    <Value xsi:type="xsd:boolean">true</Value>
                                 </SerializationItem>
                             </Properties>
                             <IsBreakpoint>false</IsBreakpoint>
@@ -8420,6 +8426,7 @@
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>Annotation</Name>
+                                            <Value xsi:type="xsd:string">Создание и форматирование Excel-файла</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -8464,7 +8471,7 @@
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ShowAnnotation</Name>
-                                            <Value xsi:type="xsd:boolean">false</Value>
+                                            <Value xsi:type="xsd:boolean">true</Value>
                                         </SerializationItem>
                                     </Properties>
                                     <IsBreakpoint>false</IsBreakpoint>
@@ -8482,6 +8489,7 @@
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>Annotation</Name>
+                                            <Value xsi:type="xsd:string">Логирование ошибок</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -8576,12 +8584,12 @@
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>IsCollapsed</Name>
-                                            <Value xsi:type="xsd:boolean">true</Value>
+                                            <Value xsi:type="xsd:boolean">false</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ShowAnnotation</Name>
-                                            <Value xsi:type="xsd:boolean">false</Value>
+                                            <Value xsi:type="xsd:boolean">true</Value>
                                         </SerializationItem>
                                     </Properties>
                                     <IsBreakpoint>false</IsBreakpoint>
@@ -9025,6 +9033,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>Annotation</Name>
+                                    <Value xsi:type="xsd:string">Логирование ошибок</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -9119,12 +9128,12 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>IsCollapsed</Name>
-                                    <Value xsi:type="xsd:boolean">true</Value>
+                                    <Value xsi:type="xsd:boolean">false</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ShowAnnotation</Name>
-                                    <Value xsi:type="xsd:boolean">false</Value>
+                                    <Value xsi:type="xsd:boolean">true</Value>
                                 </SerializationItem>
                             </Properties>
                             <IsBreakpoint>false</IsBreakpoint>
@@ -9784,7 +9793,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                             <Name>PointsList</Name>
                             <Value xsi:type="Point">
                                 <X>594.205</X>
-                                <Y>307</Y>
+                                <Y>258.82352941176464</Y>
                             </Value>
                         </SerializationItem>
                         <SerializationItem>
@@ -9792,7 +9801,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                             <Name>PointsList</Name>
                             <Value xsi:type="Point">
                                 <X>170</X>
-                                <Y>307</Y>
+                                <Y>258.82352941176464</Y>
                             </Value>
                         </SerializationItem>
                         <SerializationItem>
@@ -10952,7 +10961,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                             <Name>PointsList</Name>
                             <Value xsi:type="Point">
                                 <X>594.205</X>
-                                <Y>307</Y>
+                                <Y>269.41176470588232</Y>
                             </Value>
                         </SerializationItem>
                         <SerializationItem>
@@ -10960,7 +10969,7 @@ $"Ошибка: {Exception.Message}"</DefaultValue>
                             <Name>PointsList</Name>
                             <Value xsi:type="Point">
                                 <X>306.0555555555556</X>
-                                <Y>307</Y>
+                                <Y>269.41176470588232</Y>
                             </Value>
                         </SerializationItem>
                     </ListValue>
