@@ -9,7 +9,7 @@
   <img src="main_scheme.png" alt="Схема">
 </p>
 
-## Пояснения
+## Пояснения для проекта
 
 **Архитектура:**
 1. **Инициализация** — чтение `Data/Config.xlsx`, подготовка данных.
@@ -27,12 +27,12 @@
 https://github.com/anthem-h/Test-Evraz.git
 ```
 
-## Пример результата Web
+## Пример результата Web-блока
 <p align="center">
   <img src="result_web.png" alt="Результат Web загрузки">
 </p>
 
-## Пример результата Excel
+## Пример результата Excel-блока
 <p align="center">
-  <img src="result.png" alt="Итоговый excel-файл">
+  <img src="result_excel.png" alt="Итоговый excel-файл">
 </p>
