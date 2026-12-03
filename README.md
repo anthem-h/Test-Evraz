@@ -6,7 +6,7 @@
 
 ## Схема главного процесса
 <p align="center">
-  <img src="main_scheme.png" alt="Схема">
+  <img src="Описание/main_scheme.png" alt="Схема">
 </p>
 
 ## Пояснения для проекта
