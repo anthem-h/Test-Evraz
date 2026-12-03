@@ -126,7 +126,7 @@
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>Y</Name>
-                    <Value xsi:type="xsd:double">226.99999999999989</Value>
+                    <Value xsi:type="xsd:double">209.99999999999994</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -239,6 +239,7 @@
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>BrowserVar</Name>
+                            <Value xsi:type="xsd:string">webVar</Value>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -334,6 +335,80 @@
                     <IsBreakpoint>false</IsBreakpoint>
                     <IsIgnore>false</IsIgnore>
                     <Components>
+                        <SerializationComponent>
+                            <ClassName>LTools.WebBrowser.Elements.WFRefresh</ClassName>
+                            <AssemblyName>LTools.WebBrowser, Version=1.0.4.1, Culture=neutral, PublicKeyToken=null</AssemblyName>
+                            <Properties>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>ComponentName</Name>
+                                    <Value xsi:type="xsd:string">Обновить</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>Annotation</Name>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>TextTag</Name>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>WaitBefore</Name>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>WaitAfter</Name>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>ComponentID</Name>
+                                    <Value xmlns:q4="http://microsoft.com/wsdl/types/" xsi:type="q4:guid">54962dfd-937d-4dbe-91dd-7747d228b596</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>ContinueOnException</Name>
+                                    <Value xsi:type="xsd:boolean">false</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>PreventLogging</Name>
+                                    <Value xsi:type="xsd:boolean">false</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>SSSuccess</Name>
+                                    <Value xsi:type="xsd:boolean">false</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>SSFail</Name>
+                                    <Value xsi:type="xsd:boolean">false</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>true</IsListValue>
+                                    <Name>NoCodeProperties</Name>
+                                    <ListValue />
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>NoCodeUsed</Name>
+                                    <Value xsi:type="xsd:boolean">false</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>IsCollapsed</Name>
+                                    <Value xsi:type="xsd:boolean">false</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>ShowAnnotation</Name>
+                                    <Value xsi:type="xsd:boolean">false</Value>
+                                </SerializationItem>
+                            </Properties>
+                            <IsBreakpoint>false</IsBreakpoint>
+                            <IsIgnore>false</IsIgnore>
+                        </SerializationComponent>
                         <SerializationComponent>
                             <ClassName>LTools.UIInteraction.Elements.WFTypeText</ClassName>
                             <AssemblyName>LTools.UIInteraction, Version=1.0.0.4, Culture=neutral, PublicKeyToken=null</AssemblyName>
@@ -436,7 +511,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q4="http://microsoft.com/wsdl/types/" xsi:type="q4:guid">c8296e10-c42e-481c-ae61-40393d777bf3</Value>
+                                    <Value xmlns:q5="http://microsoft.com/wsdl/types/" xsi:type="q5:guid">c8296e10-c42e-481c-ae61-40393d777bf3</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -583,7 +658,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q5="http://microsoft.com/wsdl/types/" xsi:type="q5:guid">a7dc8686-3a81-49b8-b958-c5db5737ee79</Value>
+                                    <Value xmlns:q6="http://microsoft.com/wsdl/types/" xsi:type="q6:guid">a7dc8686-3a81-49b8-b958-c5db5737ee79</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -731,7 +806,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q6="http://microsoft.com/wsdl/types/" xsi:type="q6:guid">509e6687-c358-4ced-812f-3df4a73c1375</Value>
+                                    <Value xmlns:q7="http://microsoft.com/wsdl/types/" xsi:type="q7:guid">509e6687-c358-4ced-812f-3df4a73c1375</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -810,7 +885,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q7="http://microsoft.com/wsdl/types/" xsi:type="q7:guid">d016c2d0-f359-4fb8-814f-d0e750c188f8</Value>
+                                    <Value xmlns:q8="http://microsoft.com/wsdl/types/" xsi:type="q8:guid">d016c2d0-f359-4fb8-814f-d0e750c188f8</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -910,7 +985,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q8="http://microsoft.com/wsdl/types/" xsi:type="q8:guid">908af396-9c0b-4a34-9c98-91d669f8b1ca</Value>
+                                    <Value xmlns:q9="http://microsoft.com/wsdl/types/" xsi:type="q9:guid">908af396-9c0b-4a34-9c98-91d669f8b1ca</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -1033,7 +1108,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q9="http://microsoft.com/wsdl/types/" xsi:type="q9:guid">0f6a52bb-6d7f-4b87-aa53-72ea84950cfc</Value>
+                                    <Value xmlns:q10="http://microsoft.com/wsdl/types/" xsi:type="q10:guid">0f6a52bb-6d7f-4b87-aa53-72ea84950cfc</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -1179,7 +1254,7 @@
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q10="http://microsoft.com/wsdl/types/" xsi:type="q10:guid">905e41ed-117c-4226-bdf3-7b2b5ea5a9b6</Value>
+                                            <Value xmlns:q11="http://microsoft.com/wsdl/types/" xsi:type="q11:guid">905e41ed-117c-4226-bdf3-7b2b5ea5a9b6</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -1325,7 +1400,7 @@
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q11="http://microsoft.com/wsdl/types/" xsi:type="q11:guid">43fe3e92-f107-4114-b173-065577b356f3</Value>
+                                            <Value xmlns:q12="http://microsoft.com/wsdl/types/" xsi:type="q12:guid">43fe3e92-f107-4114-b173-065577b356f3</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -1406,7 +1481,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q12="http://microsoft.com/wsdl/types/" xsi:type="q12:guid">d9e32e60-87b9-4feb-96eb-8bc8645a71e1</Value>
+                                    <Value xmlns:q13="http://microsoft.com/wsdl/types/" xsi:type="q13:guid">d9e32e60-87b9-4feb-96eb-8bc8645a71e1</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -1499,7 +1574,7 @@
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q13="http://microsoft.com/wsdl/types/" xsi:type="q13:guid">3585621e-b94a-4e0f-a75c-3e87bbb2c7a1</Value>
+                                    <Value xmlns:q14="http://microsoft.com/wsdl/types/" xsi:type="q14:guid">3585621e-b94a-4e0f-a75c-3e87bbb2c7a1</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -1623,7 +1698,7 @@ if (!string.IsNullOrEmpty(matchedFile))
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q14="http://microsoft.com/wsdl/types/" xsi:type="q14:guid">30757cfb-149d-4223-b80a-f02e900f3f20</Value>
+                                            <Value xmlns:q15="http://microsoft.com/wsdl/types/" xsi:type="q15:guid">30757cfb-149d-4223-b80a-f02e900f3f20</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -1714,7 +1789,7 @@ if (!string.IsNullOrEmpty(matchedFile))
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q15="http://microsoft.com/wsdl/types/" xsi:type="q15:guid">c176abff-385f-40a1-9de9-1d1a8300148b</Value>
+                                            <Value xmlns:q16="http://microsoft.com/wsdl/types/" xsi:type="q16:guid">c176abff-385f-40a1-9de9-1d1a8300148b</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -1807,7 +1882,7 @@ if (!string.IsNullOrEmpty(matchedFile))
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
                                                     <Name>ComponentID</Name>
-                                                    <Value xmlns:q16="http://microsoft.com/wsdl/types/" xsi:type="q16:guid">fad9e2a1-7887-4085-9955-cb48c7237a5f</Value>
+                                                    <Value xmlns:q17="http://microsoft.com/wsdl/types/" xsi:type="q17:guid">fad9e2a1-7887-4085-9955-cb48c7237a5f</Value>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
@@ -1911,7 +1986,7 @@ if (!string.IsNullOrEmpty(matchedFile))
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q17="http://microsoft.com/wsdl/types/" xsi:type="q17:guid">256e2f80-e9e8-4145-be83-886d07fb944e</Value>
+                                    <Value xmlns:q18="http://microsoft.com/wsdl/types/" xsi:type="q18:guid">256e2f80-e9e8-4145-be83-886d07fb944e</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -2008,7 +2083,7 @@ if (!string.IsNullOrEmpty(matchedFile))
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q18="http://microsoft.com/wsdl/types/" xsi:type="q18:guid">b999443f-b02c-4325-bcd9-3c2188c9c84d</Value>
+                                    <Value xmlns:q19="http://microsoft.com/wsdl/types/" xsi:type="q19:guid">b999443f-b02c-4325-bcd9-3c2188c9c84d</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -2099,7 +2174,7 @@ if (!string.IsNullOrEmpty(matchedFile))
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>ComponentID</Name>
-                                    <Value xmlns:q19="http://microsoft.com/wsdl/types/" xsi:type="q19:guid">8b400185-9a9e-441a-b9d3-1449a639eda6</Value>
+                                    <Value xmlns:q20="http://microsoft.com/wsdl/types/" xsi:type="q20:guid">8b400185-9a9e-441a-b9d3-1449a639eda6</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -2199,7 +2274,7 @@ System.IO.File.Delete(downloadFile);</Value>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q20="http://microsoft.com/wsdl/types/" xsi:type="q20:guid">6f5ae5d0-8144-485b-8eb7-1b246f1b8e34</Value>
+                                            <Value xmlns:q21="http://microsoft.com/wsdl/types/" xsi:type="q21:guid">6f5ae5d0-8144-485b-8eb7-1b246f1b8e34</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -2292,7 +2367,7 @@ System.IO.File.Delete(downloadFile);</Value>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>ComponentID</Name>
-                                            <Value xmlns:q21="http://microsoft.com/wsdl/types/" xsi:type="q21:guid">01a2ab0d-cd76-4bcf-adf0-2bbd24d45c88</Value>
+                                            <Value xmlns:q22="http://microsoft.com/wsdl/types/" xsi:type="q22:guid">01a2ab0d-cd76-4bcf-adf0-2bbd24d45c88</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -2379,12 +2454,12 @@ System.IO.File.Delete(downloadFile);</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>StartElementID</Name>
-                    <Value xmlns:q22="http://microsoft.com/wsdl/types/" xsi:type="q22:guid">a7ca207d-d7ac-4797-9026-3c98129c1f42</Value>
+                    <Value xmlns:q23="http://microsoft.com/wsdl/types/" xsi:type="q23:guid">a7ca207d-d7ac-4797-9026-3c98129c1f42</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>EndElementID</Name>
-                    <Value xmlns:q23="http://microsoft.com/wsdl/types/" xsi:type="q23:guid">47d42897-fc5b-4a54-8386-58d7656ca12a</Value>
+                    <Value xmlns:q24="http://microsoft.com/wsdl/types/" xsi:type="q24:guid">47d42897-fc5b-4a54-8386-58d7656ca12a</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
@@ -2440,7 +2515,7 @@ System.IO.File.Delete(downloadFile);</Value>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
                     <Name>ComponentID</Name>
-                    <Value xmlns:q24="http://microsoft.com/wsdl/types/" xsi:type="q24:guid">6e0e093c-b914-4227-adad-e116580d6a63</Value>
+                    <Value xmlns:q25="http://microsoft.com/wsdl/types/" xsi:type="q25:guid">4ed77a22-ca88-423b-969a-46c012bc07f2</Value>
                 </SerializationItem>
                 <SerializationItem>
                     <IsListValue>false</IsListValue>
