@@ -318,6 +318,7 @@ checkURL = (url, paramName) =&gt;
 	"SystemExPath",
 	"BusinessExPath",
 	"SuccessExPath",
+	"MainExPath",
 	"chromeUserDataPath",
 	"profileDir",
 	"downloadPath"

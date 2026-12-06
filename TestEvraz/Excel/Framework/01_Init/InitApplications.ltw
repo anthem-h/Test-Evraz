@@ -217,6 +217,7 @@ checkFolder = (path, paramName) =&gt;
 	"SystemExPath",
 	"BusinessExPath",
 	"SuccessExPath",
+	"MainExPath"
 }
 </Value>
                     </SerializationItem>
