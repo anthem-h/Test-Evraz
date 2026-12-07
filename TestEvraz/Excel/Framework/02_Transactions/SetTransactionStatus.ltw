@@ -682,7 +682,8 @@ args.Add("{4}", $"{transactionItem.Key}");</Value>
 .Replace("{1}", args["1"])
 .Replace("{2}", args["2"])
 .Replace("{3}", args["3"])
-.Replace("{4}", args["4"])</Value>
+.Replace("{4}", args["4"])
+.Replace("\\n", "\r\n");</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -961,7 +962,8 @@ argsResult.Add("{2}", resultFile);</Value>
                                                     <Name>Script</Name>
                                                     <Value xsi:type="xsd:string">messageResult = Config["messageResult"].ToString().Trim()
 .Replace("{1}", argsResult["1"])
-.Replace("{2}", argsResult["2"])</Value>
+.Replace("{2}", argsResult["2"])
+.Replace("\\n", "\r\n");</Value>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
@@ -2721,7 +2723,8 @@ args.Add("{4}", $"{transactionItem.Key}");</Value>
 .Replace("{1}", args["1"])
 .Replace("{2}", args["2"])
 .Replace("{3}", args["3"])
-.Replace("{4}", args["4"])</Value>
+.Replace("{4}", args["4"])
+.Replace("\\n", "\r\n");</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -4438,7 +4441,8 @@ args.Add("{4}", $"{transactionItem.Key}");</Value>
 .Replace("{1}", args["1"])
 .Replace("{2}", args["2"])
 .Replace("{3}", args["3"])
-.Replace("{3}", args["4"])</Value>
+.Replace("{3}", args["4"])
+.Replace("\\n", "\r\n");</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>

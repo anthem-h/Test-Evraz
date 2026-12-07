@@ -293,7 +293,8 @@ args.Add("{2}", DateTime.Now.ToString());
                                 <Name>Script</Name>
                                 <Value xsi:type="xsd:string">message = Config["messageMain"].ToString().Trim()
 .Replace("{1}", args["1"])
-.Replace("{2}", args["2"])</Value>
+.Replace("{2}", args["2"])
+.Replace("\\n", "\r\n");</Value>
                             </SerializationItem>
                             <SerializationItem>
                                 <IsListValue>false</IsListValue>
