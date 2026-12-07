@@ -206,15 +206,6 @@
                     <Properties>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
-                            <Name>ComponentName</Name>
-                            <Value xsi:type="xsd:string">Try закрыть все приложения</Value>
-                        </SerializationItem>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
-                            <Name>Annotation</Name>
-                        </SerializationItem>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
                             <Name>Exc</Name>
                             <Value xsi:type="xsd:string">Exception</Value>
                         </SerializationItem>
@@ -244,11 +235,20 @@
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
+                            <Name>ComponentName</Name>
+                            <Value xsi:type="xsd:string">Try закрыть все приложения</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
                             <Name>WaitBefore</Name>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>WaitAfter</Name>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>Annotation</Name>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -538,6 +538,15 @@
                             <Properties>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
+                                    <Name>ComponentName</Name>
+                                    <Value xsi:type="xsd:string">Try-Catch (Ошибки в общих блоках Main)</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>Annotation</Name>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
                                     <Name>Exc</Name>
                                     <Value xsi:type="xsd:string">Exception</Value>
                                 </SerializationItem>
@@ -585,20 +594,11 @@
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
-                                    <Name>ComponentName</Name>
-                                    <Value xsi:type="xsd:string">Try-Catch (Ошибки в общих блоках Main)</Value>
-                                </SerializationItem>
-                                <SerializationItem>
-                                    <IsListValue>false</IsListValue>
                                     <Name>WaitBefore</Name>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>WaitAfter</Name>
-                                </SerializationItem>
-                                <SerializationItem>
-                                    <IsListValue>false</IsListValue>
-                                    <Name>Annotation</Name>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -2477,15 +2477,6 @@
                             <Properties>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
-                                    <Name>ComponentName</Name>
-                                    <Value xsi:type="xsd:string">Try Catch Получить транзакцию</Value>
-                                </SerializationItem>
-                                <SerializationItem>
-                                    <IsListValue>false</IsListValue>
-                                    <Name>Annotation</Name>
-                                </SerializationItem>
-                                <SerializationItem>
-                                    <IsListValue>false</IsListValue>
                                     <Name>Exc</Name>
                                     <Value xsi:type="xsd:string">Exception</Value>
                                 </SerializationItem>
@@ -2516,11 +2507,20 @@
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
+                                    <Name>ComponentName</Name>
+                                    <Value xsi:type="xsd:string">Try Catch Получить транзакцию</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
                                     <Name>WaitBefore</Name>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>WaitAfter</Name>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>Annotation</Name>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -3396,15 +3396,6 @@
                     <Properties>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
-                            <Name>ComponentName</Name>
-                            <Value xsi:type="xsd:string">Try инициализаировать настройки и приложения</Value>
-                        </SerializationItem>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
-                            <Name>Annotation</Name>
-                        </SerializationItem>
-                        <SerializationItem>
-                            <IsListValue>false</IsListValue>
                             <Name>Exc</Name>
                             <Value xsi:type="xsd:string">Exception</Value>
                         </SerializationItem>
@@ -3434,11 +3425,20 @@
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
+                            <Name>ComponentName</Name>
+                            <Value xsi:type="xsd:string">Try инициализаировать настройки и приложения</Value>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
                             <Name>WaitBefore</Name>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
                             <Name>WaitAfter</Name>
+                        </SerializationItem>
+                        <SerializationItem>
+                            <IsListValue>false</IsListValue>
+                            <Name>Annotation</Name>
                         </SerializationItem>
                         <SerializationItem>
                             <IsListValue>false</IsListValue>
@@ -3523,7 +3523,7 @@
                                             <Value xsi:type="MultipleAssignItem">
                                                 <Variable>sheetsConfig</Variable>
                                                 <IsNoCodeVariable>false</IsNoCodeVariable>
-                                                <Assign>new String[] {"Параметры","Константы", "Исключения", "Сообщения"}</Assign>
+                                                <Assign>new String[] {"Параметры","Константы", "Логи", "Исключения", "Сообщения"}</Assign>
                                                 <IsNoCodeAssign>false</IsNoCodeAssign>
                                             </Value>
                                         </SerializationItem>
@@ -5568,15 +5568,6 @@ listProcesses.ForEach(el =&gt; el.Trim());</Value>
                             <Properties>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
-                                    <Name>ComponentName</Name>
-                                    <Value xsi:type="xsd:string">Try обработать транзацию</Value>
-                                </SerializationItem>
-                                <SerializationItem>
-                                    <IsListValue>false</IsListValue>
-                                    <Name>Annotation</Name>
-                                </SerializationItem>
-                                <SerializationItem>
-                                    <IsListValue>false</IsListValue>
                                     <Name>Exc</Name>
                                     <Value xsi:type="xsd:string">Exception</Value>
                                 </SerializationItem>
@@ -5606,11 +5597,20 @@ listProcesses.ForEach(el =&gt; el.Trim());</Value>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
+                                    <Name>ComponentName</Name>
+                                    <Value xsi:type="xsd:string">Try обработать транзацию</Value>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
                                     <Name>WaitBefore</Name>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
                                     <Name>WaitAfter</Name>
+                                </SerializationItem>
+                                <SerializationItem>
+                                    <IsListValue>false</IsListValue>
+                                    <Name>Annotation</Name>
                                 </SerializationItem>
                                 <SerializationItem>
                                     <IsListValue>false</IsListValue>
@@ -6636,15 +6636,6 @@ listProcesses.ForEach(el =&gt; el.Trim());</Value>
                                     <Properties>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
-                                            <Name>ComponentName</Name>
-                                            <Value xsi:type="xsd:string">Try Catch SetTransactionStatus (Успех)</Value>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
-                                            <Name>Annotation</Name>
-                                        </SerializationItem>
-                                        <SerializationItem>
-                                            <IsListValue>false</IsListValue>
                                             <Name>Exc</Name>
                                             <Value xsi:type="xsd:string">Exception</Value>
                                         </SerializationItem>
@@ -6675,11 +6666,20 @@ listProcesses.ForEach(el =&gt; el.Trim());</Value>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
+                                            <Name>ComponentName</Name>
+                                            <Value xsi:type="xsd:string">Try Catch SetTransactionStatus (Успех)</Value>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
                                             <Name>WaitBefore</Name>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
                                             <Name>WaitAfter</Name>
+                                        </SerializationItem>
+                                        <SerializationItem>
+                                            <IsListValue>false</IsListValue>
+                                            <Name>Annotation</Name>
                                         </SerializationItem>
                                         <SerializationItem>
                                             <IsListValue>false</IsListValue>
@@ -7253,15 +7253,6 @@ listProcesses.ForEach(el =&gt; el.Trim());</Value>
                                             <Properties>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
-                                                    <Name>ComponentName</Name>
-                                                    <Value xsi:type="xsd:string">Try Catch SetTransactionStatus (По умолчанию)</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>Annotation</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
                                                     <Name>Exc</Name>
                                                     <Value xsi:type="xsd:string">Exception</Value>
                                                 </SerializationItem>
@@ -7292,11 +7283,20 @@ listProcesses.ForEach(el =&gt; el.Trim());</Value>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
+                                                    <Name>ComponentName</Name>
+                                                    <Value xsi:type="xsd:string">Try Catch SetTransactionStatus (По умолчанию)</Value>
+                                                </SerializationItem>
+                                                <SerializationItem>
+                                                    <IsListValue>false</IsListValue>
                                                     <Name>WaitBefore</Name>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
                                                     <Name>WaitAfter</Name>
+                                                </SerializationItem>
+                                                <SerializationItem>
+                                                    <IsListValue>false</IsListValue>
+                                                    <Name>Annotation</Name>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
@@ -7948,15 +7948,6 @@ listProcesses.ForEach(el =&gt; el.Trim());</Value>
                                             <Properties>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
-                                                    <Name>ComponentName</Name>
-                                                    <Value xsi:type="xsd:string">Try Catch Set Transaction Status (BRE)</Value>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
-                                                    <Name>Annotation</Name>
-                                                </SerializationItem>
-                                                <SerializationItem>
-                                                    <IsListValue>false</IsListValue>
                                                     <Name>Exc</Name>
                                                     <Value xsi:type="xsd:string">Exception</Value>
                                                 </SerializationItem>
@@ -7987,11 +7978,20 @@ listProcesses.ForEach(el =&gt; el.Trim());</Value>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
+                                                    <Name>ComponentName</Name>
+                                                    <Value xsi:type="xsd:string">Try Catch Set Transaction Status (BRE)</Value>
+                                                </SerializationItem>
+                                                <SerializationItem>
+                                                    <IsListValue>false</IsListValue>
                                                     <Name>WaitBefore</Name>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
                                                     <Name>WaitAfter</Name>
+                                                </SerializationItem>
+                                                <SerializationItem>
+                                                    <IsListValue>false</IsListValue>
+                                                    <Name>Annotation</Name>
                                                 </SerializationItem>
                                                 <SerializationItem>
                                                     <IsListValue>false</IsListValue>
